@@ -76,7 +76,7 @@
             <div class="prose reveal">
               <p>Mapping a field like organic bioelectronics for plants is slow, and the usual market databases are close to useless for it: most of the field lives in papers and lab pages, far from any startup directory. I kept running into that wall as a researcher, so I built a tool that treats the problem as the signal.</p>
               <p>Academic papers print their authors&rsquo; affiliations near the top, in a predictable typographic pattern. The discovery step slides a 400-word window across each page, keeps the stretch densest in words like <em>institute</em>, <em>laboratory</em> and <em>university</em>, and pulls out candidate organisations. Each candidate is then checked against the open web, and survives only if its own pages mention at least two of the field&rsquo;s keywords. A small lab that actually works on plant electrodes gets in. A chemistry department that once shared a co-author stays out.</p>
-              <p>Only then does a language model get involved, twice: once to say yes or no to each candidate, once to turn the survivors into clean records. From there the pipeline scrapes every entity, extracts twelve structured fields (stage, funding, key people, competitive position, a relevance score), enriches them with targeted searches that resolve papers through Semantic Scholar and patents through Google Patents, and renders a single self-contained HTML report. A field that would take an afternoon of browser tabs takes about five minutes, and every step is cached, so changing one input never means starting again.</p>
+              <p>Only then does a language model get involved, twice: once to say yes or no to each candidate, once to turn the survivors into clean records. From there the pipeline scrapes every entity, extracts twelve structured fields (stage, funding, key people, competitive position, a relevance score), enriches them with targeted searches that resolve papers through Semantic Scholar and patents through Google Patents, and renders a single self-contained HTML report. A ten-entity field maps in a few minutes, and every stage is cached, so changing one input never means starting again.</p>
             </div>
             <aside class="reveal">
               <dl class="specs">
@@ -144,7 +144,7 @@
             <aside class="reveal">
               <dl class="specs">
                 <div><dt>Role</dt><dd>Everything, including the athlete</dd></div>
-                <div><dt>Stack</dt><dd>Python, Streamlit, pandas, Plotly</dd></div>
+                <div><dt>Stack</dt><dd>Python, Streamlit</dd></div>
                 <div><dt>Data</dt><dd>Local CSV and JSON files; nothing leaves the machine unless I ask for coaching</dd></div>
                 <div><dt>Models</dt><dd>Claude through the Anthropic API, or qwen2.5 through Ollama</dd></div>
                 <div><dt>Source</dt><dd><a href="https://github.com/leoturambar/Gym-Tracker" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></dd></div>
@@ -177,7 +177,7 @@
                 <div><dt>Role</dt><dd>Everything, including the reading</dd></div>
                 <div><dt>Stack</dt><dd>Python, Streamlit, NetworkX, Plotly</dd></div>
                 <div><dt>Loop</dt><dd>Read, discuss, export, ingest, brief, repeat</dd></div>
-                <div><dt>Models</dt><dd>Claude for the sessions; Claude or a local model for suggestions and duplicate checks</dd></div>
+                <div><dt>Models</dt><dd>Claude for the reading sessions; Claude or a local model through Ollama for prompt suggestions</dd></div>
                 <div><dt>Source</dt><dd><a href="https://github.com/leoturambar/Knowledge-Map" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></dd></div>
               </dl>
               <p class="lesson">A note is only as useful as its connections. Write the connections down.</p>
