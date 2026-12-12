@@ -1,947 +1,317 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="PhD physicist and researcher. Life sciences, deep tech, and the bridge between the two." />
-  <meta property="og:title" content="Leonardo Maver — Physicist, Researcher, Builder" />
-  <meta property="og:description" content="PhD in Physics. Postdoc in bioelectronics and stem cell biology. Building AI tools, and still writing what comes next." />
-  <meta property="og:image" content="https://leoturambar.github.io/assets/og-image.jpg" />
-  <meta property="og:url" content="https://leoturambar.github.io" />
-  <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://leoturambar.github.io/assets/og-image.jpg" />
-  <meta name="google-site-verification" content="jg_YA6pFb_Jv6TnxJs70vP9fLTvLlXYMBbaYQu-QIKU" />
-  <title>Leonardo Maver</title>
-
-  <!-- Google Fonts: DM Serif Display (headings) + Inter (body) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-
-  <style>
-    /* ============================================================
-       CSS CUSTOM PROPERTIES
-       ============================================================ */
-    :root {
-      --color-bg:      #0d0d0d;
-      --color-text:    #f0ede8;
-      --color-accent:  #c8a96e;
-      --color-muted:   rgba(240, 237, 232, 0.45);
-      --color-border:  rgba(240, 237, 232, 0.12);
-
-      --font-display: 'DM Serif Display', Georgia, serif;
-      --font-body:    'Inter', system-ui, sans-serif;
-
-      --size-xs:   0.75rem;   /*  12px */
-      --size-sm:   0.875rem;  /*  14px */
-      --size-base: 1rem;      /*  16px */
-      --size-md:   1.125rem;  /*  18px */
-      --size-lg:   1.5rem;    /*  24px */
-      --size-xl:   2rem;      /*  32px */
-      --size-2xl:  3rem;      /*  48px */
-      --size-3xl:  4.5rem;    /*  72px */
-      --size-4xl:  7rem;      /* 112px */
-
-      --transition-fast:   150ms ease;
-      --transition-medium: 300ms ease;
-    }
-
-    /* ============================================================
-       RESET & BASE
-       ============================================================ */
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      font-size: 16px;
-      scroll-behavior: smooth;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      background-color: var(--color-bg);
-      color: var(--color-text);
-      font-family: var(--font-body);
-      font-weight: 300;
-      font-size: var(--size-base);
-      line-height: 1.6;
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img, svg {
-      display: block;
-      max-width: 100%;
-    }
-
-    ul, ol {
-      list-style: none;
-    }
-
-    /* ============================================================
-       TYPOGRAPHY HELPERS
-       ============================================================ */
-    .display {
-      font-family: var(--font-display);
-      font-weight: 400;
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-    }
-
-    .display-italic {
-      font-family: var(--font-display);
-      font-style: italic;
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-    }
-
-    .label {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--color-muted);
-    }
-
-    /* ============================================================
-       HERO
-       ============================================================ */
-    .hero {
-      position: relative;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 0 8vw;
-      /* Background moved to .home-wrapper so gradient spans both columns */
-    }
-
-    .hero__name {
-      font-family: var(--font-display);
-      font-size: var(--size-4xl);
-      font-weight: 400;
-      line-height: 1.0;
-      letter-spacing: -0.025em;
-      color: var(--color-text);
-      max-width: 14ch;
-    }
-
-    .hero__tagline {
-      font-family: var(--font-display);
-      font-style: italic;
-      font-size: var(--size-xl);
-      font-weight: 400;
-      line-height: 1.3;
-      color: var(--color-muted);
-      margin-top: 2rem;
-      max-width: 32ch;
-    }
-
-    /* Scroll indicator — bottom center of viewport */
-    .hero__scroll {
-      position: absolute;
-      bottom: 2.5rem;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--color-muted);
-      animation: scroll-bounce 2s ease-in-out infinite;
-    }
-
-    .hero__scroll-label {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    .hero__scroll-arrow {
-      width: 20px;
-      height: 20px;
-      border-right: 1.5px solid currentColor;
-      border-bottom: 1.5px solid currentColor;
-      transform: rotate(45deg);
-      margin-top: -4px;
-    }
-
-    @keyframes scroll-bounce {
-      0%, 100% { transform: translateX(-50%) translateY(0);   opacity: 0.45; }
-      50%       { transform: translateX(-50%) translateY(8px); opacity: 0.75; }
-    }
-
-    /* ── Hero responsive ────────────────────────────────────────── */
-    @media (max-width: 900px) {
-      .hero__name    { font-size: var(--size-3xl); }
-      .hero__tagline { font-size: var(--size-lg);  }
-    }
-
-    @media (max-width: 560px) {
-      .hero__name    { font-size: var(--size-2xl); }
-      .hero__tagline { font-size: var(--size-md);  }
-      .hero          { padding: 0 6vw; }
-    }
-
-    /* ============================================================
-       NAV
-       ============================================================ */
-    .nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      padding: 1.5rem 8vw;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(-6px);
-      transition:
-        opacity var(--transition-medium),
-        transform var(--transition-medium),
-        background-color var(--transition-medium),
-        backdrop-filter var(--transition-medium);
-    }
-
-    .nav.is-visible {
-      opacity: 1;
-      pointer-events: auto;
-      transform: translateY(0);
-    }
-
-    .nav.has-bg {
-      background-color: rgba(13, 13, 13, 0.82);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--color-border);
-    }
-
-    .nav__wordmark {
-      font-family: var(--font-display);
-      font-size: var(--size-sm);
-      letter-spacing: 0.04em;
-      color: var(--color-text);
-      opacity: 0.7;
-      transition: opacity var(--transition-fast);
-    }
-
-    .nav__wordmark:hover {
-      opacity: 1;
-    }
-
-    .nav__links {
-      display: flex;
-      align-items: center;
-      gap: 2.5rem;
-    }
-
-    .nav__link {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--color-muted);
-      transition: color var(--transition-fast);
-      position: relative;
-    }
-
-    .nav__link::after {
-      content: '';
-      position: absolute;
-      bottom: -3px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background-color: var(--color-accent);
-      transition: width var(--transition-medium);
-    }
-
-    .nav__link:hover {
-      color: var(--color-text);
-    }
-
-    .nav__link:hover::after {
-      width: 100%;
-    }
-
-    /* ── Nav responsive ─────────────────────────────────────────── */
-    @media (max-width: 560px) {
-      .nav                  { padding: 1.25rem 6vw; }
-      .nav__links           { gap: 1.5rem; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; }
-      .nav__wordmark        { font-size: var(--size-xs); }
-    }
-
-    /* ============================================================
-       HOME WRAPPER
-       Two-column layout: left scrolls, right is sticky.
-       Collapses to single column below 900px.
-       ============================================================ */
-    .home-wrapper {
-      display: grid;
-      grid-template-columns: 3fr 2fr;
-      /* Gradient spans both columns — covers the full two-column width */
-      background:
-        radial-gradient(
-          ellipse 80% 60% at 75% 50%,
-          rgba(200, 169, 110, 0.055) 0%,
-          transparent 70%
-        ),
-        var(--color-bg);
-    }
-
-    .home-wrapper__right {
-      position: sticky;
-      top: 0;
-      height: 100vh;         /* column acts as a full-viewport panel */
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      padding-right: 8vw;
-      pointer-events: none;
-    }
-
-    .home-portrait {
-      width: 100%;
-      max-width: 1140px;
-      height: auto;
-      display: block;
-      object-fit: contain;
-      object-position: top;
-    }
-
-    /* Hide entirely on tablet and mobile */
-    @media (max-width: 900px) {
-      .home-wrapper        { display: block; }
-      .home-wrapper__right { display: none; }
-    }
-
-    /* ============================================================
-       POSITIONING SECTION
-       ============================================================ */
-    .positioning {
-      padding: 10vw 8vw;
-      max-width: 1200px;
-    }
-
-    .positioning__motif {
-      font-family: var(--font-display);
-      font-style: italic;
-      font-size: var(--size-2xl);
-      font-weight: 400;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      color: var(--color-text);
-      max-width: 22ch;
-      padding-top: 1.75rem;
-      border-top: 1px solid var(--color-accent);
-    }
-
-    .positioning__body {
-      margin-top: 2.5rem;
-      max-width: 52ch;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .positioning__body p {
-      font-family: var(--font-body);
-      font-size: var(--size-md);
-      font-weight: 300;
-      line-height: 1.75;
-      color: var(--color-muted);
-    }
-
-    .positioning__body p strong {
-      font-weight: 400;
-      color: var(--color-text);
-    }
-
-    .positioning__more {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      margin-top: 1.5rem;
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--color-accent);
-      text-decoration: none;
-      width: fit-content;
-    }
-
-    .positioning__more::after {
-      content: '→';
-      transition: transform var(--transition-fast);
-    }
-
-    .positioning__more:hover::after {
-      transform: translateX(4px);
-    }
-
-    /* ── Positioning responsive ─────────────────────────────────── */
-    @media (max-width: 900px) {
-      .positioning        { padding: 14vw 8vw; }
-      .positioning__motif { font-size: var(--size-xl); max-width: 28ch; }
-    }
-
-    @media (max-width: 560px) {
-      .positioning         { padding: 16vw 6vw; }
-      .positioning__motif  { font-size: var(--size-lg); }
-      .positioning__body p { font-size: var(--size-base); }
-    }
-
-    /* ============================================================
-       PROJECTS SECTION
-       ============================================================ */
-    .projects {
-      padding: 6vw 8vw 10vw;
-    }
-
-    .projects__header {
-      display: flex;
-      align-items: baseline;
-      gap: 1.5rem;
-      padding-top: 1.75rem;
-      border-top: 1px solid var(--color-accent);
-      margin-bottom: 5rem;
-    }
-
-    .projects__header h2 {
-      font-family: var(--font-display);
-      font-size: var(--size-lg);
-      font-weight: 400;
-      letter-spacing: -0.01em;
-      color: var(--color-text);
-    }
-
-    .projects__list {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .project-card {
-      display: grid;
-      grid-template-columns: 3rem 1fr;
-      gap: 0 2rem;
-      padding: 3rem 0;
-      border-bottom: 1px solid var(--color-border);
-      text-decoration: none;
-      color: inherit;
-      position: relative;
-    }
-
-    /* Alternate cards nudged right for stagger */
-    .project-card:nth-child(even) {
-      margin-left: 8vw;
-    }
-
-    .project-card:first-child {
-      border-top: 1px solid var(--color-border);
-    }
-
-    .project-card__index {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      color: var(--color-muted);
-      padding-top: 0.3rem;
-    }
-
-    .project-card__body {
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-    }
-
-    .project-card__title {
-      font-family: var(--font-display);
-      font-size: var(--size-xl);
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      line-height: 1.1;
-      color: var(--color-text);
-      transition: color var(--transition-fast);
-    }
-
-    .project-card__pitch {
-      font-family: var(--font-body);
-      font-size: var(--size-base);
-      font-weight: 300;
-      line-height: 1.6;
-      color: var(--color-muted);
-      max-width: 54ch;
-      margin-top: 0.25rem;
-    }
-
-    .project-card__stack {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      color: var(--color-muted);
-      opacity: 0.65;
-      margin-top: 0.5rem;
-    }
-
-    .project-card__link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      margin-top: 1.25rem;
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--color-accent);
-      width: fit-content;
-    }
-
-    .project-card__link::after {
-      content: '→';
-      transition: transform var(--transition-fast);
-    }
-
-    .project-card:hover .project-card__title {
-      color: var(--color-accent);
-    }
-
-    .project-card:hover .project-card__link::after {
-      transform: translateX(4px);
-    }
-
-    .projects__footer {
-      padding-top: 3rem;
-    }
-
-    .projects__view-all {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--color-accent);
-      text-decoration: none;
-      width: fit-content;
-    }
-
-    .projects__view-all::after {
-      content: '→';
-      transition: transform var(--transition-fast);
-    }
-
-    .projects__view-all:hover::after {
-      transform: translateX(4px);
-    }
-
-    /* ── Projects responsive ────────────────────────────────────── */
-    @media (max-width: 900px) {
-      .project-card:nth-child(even) { margin-left: 0; }
-      .project-card__title          { font-size: var(--size-lg); }
-    }
-
-    @media (max-width: 560px) {
-      .projects            { padding: 6vw 6vw 12vw; }
-      .projects__header    { margin-bottom: 3rem; }
-      .project-card        { grid-template-columns: 2rem 1fr; gap: 0 1rem; }
-      .project-card__title { font-size: var(--size-md); }
-      .project-card__pitch { font-size: var(--size-sm); }
-    }
-
-    /* ============================================================
-       CONTACT / FOOTER
-       ============================================================ */
-    .contact {
-      padding: 6vw 8vw 0;
-    }
-
-    /* One row: "Find me" at 40%, the three links sharing the right 60%
-       (20% each), each right-aligned within its slot. */
-    .contact__row {
-      display: grid;
-      grid-template-columns: 2fr 3fr;   /* Find me 40% · links 60% */
-      align-items: center;
-      gap: 1.5rem 2.5rem;
-      padding-top: 1.75rem;
-      border-top: 1px solid var(--color-accent);
-    }
-
-    .contact__links {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);   /* each link 20% of the row */
-      align-items: center;
-      justify-items: end;                        /* right-aligned in each slot */
-      gap: 1rem;
-    }
-
-    .contact__title {
-      font-family: var(--font-display);
-      font-size: var(--size-3xl);
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      line-height: 1.0;
-      color: var(--color-text);
-      white-space: nowrap;
-    }
-
-    .contact__link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.7rem;
-      text-decoration: none;
-      color: var(--color-text);
-      font-family: var(--font-body);
-      font-size: var(--size-lg);
-      font-weight: 400;
-      letter-spacing: 0.01em;
-      transition: color var(--transition-fast);
-    }
-
-    .contact__icon {
-      width: 1.3em;
-      height: 1.3em;
-      fill: currentColor;
-      flex-shrink: 0;
-    }
-
-    .contact__link:hover {
-      color: var(--color-accent);
-    }
-
-    /* Copyright bar */
-    .site-footer {
-      padding: 3rem 8vw;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-top: 6rem;
-      border-top: 1px solid var(--color-border);
-    }
-
-    .site-footer__copy {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 300;
-      letter-spacing: 0.06em;
-      color: var(--color-muted);
-    }
-
-    .site-footer__copy span {
-      color: var(--color-text);
-      font-weight: 400;
-    }
-
-    /* ── Contact responsive ─────────────────────────────────────── */
-    @media (max-width: 900px) {
-      .contact__row    { grid-template-columns: 1fr; }
-      .contact__title  { font-size: var(--size-2xl); }
-      .contact__links  { justify-items: start; }
-    }
-
-    @media (max-width: 560px) {
-      .contact         { padding: 6vw 6vw 0; }
-      .contact__row    { grid-template-columns: 1fr; gap: 1.25rem; }
-      .contact__title  { font-size: var(--size-xl); }
-      .contact__links  { grid-template-columns: 1fr; justify-items: start; gap: 0.85rem; }
-      .site-footer     { padding: 2.5rem 6vw; margin-top: 4rem; }
-    }
-
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leonardo Maver · Physicist by training, translator by temperament</title>
+  <meta name="description" content="Leonardo Maver, PhD. Physicist and former bioelectronics researcher (Politecnico di Milano, IIT, UC Irvine), now Application Specialist for life-sciences microscopy at ZEISS in Milan.">
+  <link rel="canonical" href="https://leoturambar.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leoturambar.github.io/">
+  <meta property="og:title" content="Leonardo Maver · Physicist by training, translator by temperament">
+  <meta property="og:description" content="Seven years teaching living cells to answer light. Now on the other side of the microscope, at ZEISS.">
+  <meta property="og:image" content="https://leoturambar.github.io/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://leoturambar.github.io/assets/og-image.jpg">
+  <meta name="google-site-verification" content="jg_YA6pFb_Jv6TnxJs70vP9fLTvLlXYMBbaYQu-QIKU">
+  <meta name="theme-color" content="#0b0a09">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Leonardo Maver",
+    "url": "https://leoturambar.github.io/",
+    "image": "https://leoturambar.github.io/assets/og-image.jpg",
+    "jobTitle": "Application Specialist, Life Sciences Microscopy",
+    "worksFor": { "@type": "Organization", "name": "ZEISS" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Politecnico di Milano" },
+      { "@type": "CollegeOrUniversity", "name": "Università degli Studi di Milano-Bicocca" }
+    ],
+    "knowsAbout": ["Physics", "Bioelectronics", "Biomaterials", "Stem cell biology", "Electrophysiology", "Microscopy", "Image analysis", "Large language models"],
+    "sameAs": [
+      "https://www.linkedin.com/in/leoturambar",
+      "https://github.com/leoturambar",
+      "https://scholar.google.com/citations?user=0VsWUF8AAAAJ"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ============================================================
-       NAV (fixed, revealed on scroll)
-       ============================================================ -->
-  <nav class="nav" aria-label="Main navigation">
-    <a href="index.html" class="nav__wordmark">Leonardo Maver</a>
-    <ul class="nav__links" role="list">
-      <li><a href="about.html"       class="nav__link">About</a></li>
-      <li><a href="experience.html"  class="nav__link">Experience</a></li>
-      <li><a href="projects.html"    class="nav__link">Projects</a></li>
-      <li><a href="skills.html"      class="nav__link">Skills</a></li>
-      <li><a href="#contact"         class="nav__link">Contact</a></li>
-    </ul>
-  </nav>
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Leonardo Maver, home">Leonardo <em>Maver</em></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+      <span data-menu-label>Menu</span><span class="menu-toggle__bars" aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="about.html"><span class="nav-num" aria-hidden="true">01</span>About</a></li>
+        <li><a href="experience.html"><span class="nav-num" aria-hidden="true">02</span>Experience</a></li>
+        <li><a href="projects.html"><span class="nav-num" aria-hidden="true">03</span>Projects</a></li>
+        <li><a href="skills.html"><span class="nav-num" aria-hidden="true">04</span>Skills</a></li>
+        <li><a href="#contact"><span class="nav-num" aria-hidden="true">05</span>Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <!-- ============================================================
-       HOME WRAPPER
-       Left column scrolls; right column holds sticky LM monogram.
-       Placeholder for photo — replace .home-lm with <img> when ready.
-       ============================================================ -->
-  <div class="home-wrapper">
-    <div class="home-wrapper__left">
+  <main id="main">
 
-      <!-- ── HERO ──────────────────────────────────────────────── -->
-      <section class="hero" aria-label="Introduction">
+    <!-- ==================================================================
+         HERO · Fig. 0 (assets/js/cells.js draws the culture)
+         ================================================================== -->
+    <section class="hero" aria-labelledby="hero-name">
+      <canvas class="hero__canvas" data-cells role="img"
+        aria-label="Animated illustration: a field of stem cells on a light-sensitive polymer. A warm light moves across them, and the cells it touches glow green as they respond."></canvas>
 
-        <h1 class="hero__name display">Leonardo Maver</h1>
+      <div class="hero__content">
+        <span class="hero__eyebrow label">Physicist &middot; Application Specialist at ZEISS &middot; Milan</span>
+        <h1 class="hero__name" id="hero-name"><span>Leonardo</span> <span class="hero__name-2">Maver</span></h1>
+        <p class="hero__line">Physicist by training, translator by temperament.</p>
+        <p class="hero__intro">Seven years teaching living cells to answer light, in labs in Milan and California. Now on the other side of the microscope, helping scientists see what they came for.</p>
+      </div>
 
-        <p class="hero__tagline">
-          Physicist. Researcher.<br>Just getting started.
-        </p>
-
-        <!-- Scroll indicator -->
-        <div class="hero__scroll" aria-hidden="true">
-          <span class="hero__scroll-label">Scroll</span>
-          <div class="hero__scroll-arrow"></div>
+      <div class="hero__foot">
+        <p class="caption hero__caption"><b>Fig. 0</b>Human stem cells on a light-sensitive polymer, stylised. Move the light, or let it wander: the cells it touches answer with calcium, and sometimes pass the message on. I spent four years watching this happen for real. It was slower, and considerably less photogenic.</p>
+        <div class="trace" aria-hidden="true">
+          <canvas data-trace width="190" height="46"></canvas>
+          <span class="trace__readout" data-readout>&Delta;F/F&#8320;</span>
         </div>
+        <a class="scroll-cue" href="#through-line">Scroll</a>
+      </div>
+    </section>
 
-      </section>
+    <!-- ==================================================================
+         § 01 · THROUGH-LINE
+         ================================================================== -->
+    <section class="section wrap" id="through-line" aria-labelledby="through-line-title">
+      <div class="kicker reveal"><span class="kicker__num">&sect; 01</span><span class="label">Through-line</span></div>
 
-      <!-- ── POSITIONING ───────────────────────────────────────── -->
-      <section class="positioning" aria-label="About">
+      <h2 class="statement reveal" id="through-line-title">Most of my working life has circled one question: what happens when <em>light</em> touches something, and how do you prove it?</h2>
+      <p class="statement-aside reveal">With a long, instructive detour through heat.</p>
 
-        <p class="positioning__motif">
-          I understand how matter behaves at the nanoscale.
-          What comes next, I'm still writing.
-        </p>
+      <ol class="plates">
+        <li class="plate reveal">
+          <span class="label">2015 &middot; Milano-Bicocca</span>
+          <svg class="plate__glyph" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <path d="M4 10c3-3 5 3 8 0s5 3 8 0 5 3 8 0" stroke="#c9a96a"/><path d="M26 12l4 6" stroke="#c9a96a"/>
+            <rect x="18" y="22" width="30" height="30"/><path d="M25.5 22v30M33 22v30M40.5 22v30M18 29.5h30M18 37h30M18 44.5h30"/>
+            <rect x="33" y="22" width="7.5" height="7.5" fill="#c9a96a" stroke="none"/>
+          </svg>
+          <h3 class="plate__title">Counting light</h3>
+          <p class="plate__text">Arrays of silicon photomultipliers reading out fast scintillators: sensors that turn a flash of light into a number you can trust.</p>
+        </li>
+        <li class="plate reveal" style="--delay:.08s">
+          <span class="label">2017 &middot; Milano-Bicocca</span>
+          <svg class="plate__glyph" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <rect x="6" y="6" width="44" height="44" rx="3"/><rect x="13" y="13" width="30" height="30" rx="2"/><rect x="20" y="20" width="16" height="16" rx="1.5"/>
+            <rect x="25.5" y="25.5" width="5" height="5" fill="#c9a96a" stroke="none"/>
+          </svg>
+          <h3 class="plate__title">Weighing a ghost</h3>
+          <p class="plate__text">Transition-edge sensors, superconducting thermometers built to help measure the mass of the neutrino. Four kelvin, and very, very quiet.</p>
+        </li>
+        <li class="plate reveal" style="--delay:.16s">
+          <span class="label">2022 &middot; Politecnico &amp; IIT</span>
+          <svg class="plate__glyph" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <path d="M10 4l6 14M24 4l3 14M38 4l-1 14" stroke="#c9a96a"/>
+            <path d="M4 40h48"/><path d="M4 44h48" stroke-dasharray="2 3"/>
+            <path d="M9 37c4-7 10-9 19-8s14 3 19 8c-6 2-12 2-19 1S14 40 9 37z" fill="#c9a96a" fill-opacity=".18"/>
+            <ellipse cx="27" cy="33.5" rx="4.5" ry="2.4"/>
+          </svg>
+          <h3 class="plate__title">Cells that answer light</h3>
+          <p class="plate__text">A light-sensitive polymer under human stem cells, and the proof that one could talk to the other: voltage and calcium, moved by light alone.</p>
+        </li>
+        <li class="plate reveal" style="--delay:.24s">
+          <span class="label">2025 &middot; UC Irvine</span>
+          <svg class="plate__glyph" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <g fill="currentColor" stroke="none" opacity=".55"><circle cx="10" cy="40" r="1.2"/><circle cx="19" cy="40" r="1.2"/><circle cx="28" cy="40" r="1.2"/><circle cx="37" cy="40" r="1.2"/><circle cx="46" cy="40" r="1.2"/><circle cx="10" cy="48" r="1.2"/><circle cx="19" cy="48" r="1.2"/><circle cx="28" cy="48" r="1.2"/><circle cx="37" cy="48" r="1.2"/><circle cx="46" cy="48" r="1.2"/></g>
+            <path d="M3 24h12l3-14 4 26 3-12h6l3-6 3 6h16" stroke="#c9a96a"/>
+          </svg>
+          <h3 class="plate__title">Raising a heart</h3>
+          <p class="plate__text">Heart cells grown from stem cells on engineered, light-driven substrates, recorded across whole dishes and kept clean through eighteen months of continuous culture.</p>
+        </li>
+        <li class="plate plate--now reveal" style="--delay:.32s">
+          <span class="label label--gold">2026 &middot; ZEISS, Milan &middot; Now</span>
+          <svg class="plate__glyph" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <path d="M20 4h16v8H20zM18 12h20v6H18zM21 18h14l-2 14H23z"/><path d="M24 24h8M23.5 28h9"/>
+            <path d="M28 32l-14 20M28 32l14 20" stroke="#c9a96a" stroke-opacity=".7"/><path d="M10 52h36"/>
+          </svg>
+          <h3 class="plate__title">Helping others see</h3>
+          <p class="plate__text">Life-sciences microscopy: the instruments, the software, and the scientists trying to get an answer out of both.</p>
+        </li>
+      </ol>
+    </section>
 
-        <div class="positioning__body">
-          <p>
-            <strong>My background is in physics</strong> — seven years doing
-            experimental research across biomaterials, organic semiconductors,
-            and stem cell biology at Politecnico di Milano, IIT Milano and UC Irvine.
-            The work was real and the problems were hard. The frontier moved, and I
-            pushed past it.
-          </p>
-          <p>
-            <strong>In the meantime</strong> I've been building: Python apps
-            integrating LLMs into actual workflows, all shipped solo, all on GitHub.
-            Picked up certifications in project management and process improvement
-            along the way. None of it is accidental.
-          </p>
-          <p>
-            <strong>The trajectory:</strong> deep tech, but closer to where the
-            decisions get made. The science is the foundation. What gets built on
-            top is the interesting part.
-          </p>
+    <!-- ==================================================================
+         § 02 · IN FIGURES
+         ================================================================== -->
+    <section class="section wrap" aria-labelledby="figures-title">
+      <div class="kicker reveal"><span class="kicker__num">&sect; 02</span><span class="label">In figures</span></div>
+      <h2 class="heading reveal" id="figures-title">The short version, for anyone with a <em>hiring decision</em> and fifteen minutes.</h2>
 
-          <a href="about.html" class="positioning__more">More about me</a>
+      <ul class="stats">
+        <li class="stat reveal">
+          <span class="stat__num">&minus;80<small>%</small></span>
+          <span class="label label--gold">Analysis time &middot; IIT</span>
+          <p class="stat__text">A deep-learning segmentation pipeline replaced a manual microscopy workflow. Two or three working days of analysis became four hours, and the group made it standard.</p>
+        </li>
+        <li class="stat reveal" style="--delay:.08s">
+          <span class="stat__num">&lt;5<small>%</small></span>
+          <span class="label label--gold">Failure rate, from 50% &middot; UCI</span>
+          <p class="stat__text">A substrate preparation that failed half the time, traced to its surface treatment and redesigned until it failed less than once in twenty.</p>
+        </li>
+        <li class="stat reveal" style="--delay:.16s">
+          <span class="stat__num">0</span>
+          <span class="label label--gold">Contaminations in 18 months &middot; UCI</span>
+          <p class="stat__text">Antibiotic-free stem-cell cultures in month-long cycles, run continuously for a year and a half. Boring, on purpose.</p>
+        </li>
+        <li class="stat reveal" style="--delay:.24s">
+          <span class="stat__num">4</span>
+          <span class="label label--gold">Tools shipped, solo</span>
+          <p class="stat__text">Python applications built end to end, from the first sketch to the README, each because a real problem annoyed me enough to fix it.</p>
+        </li>
+      </ul>
+      <a class="more reveal" href="experience.html">The full record, with context</a>
+    </section>
 
+    <!-- ==================================================================
+         § 03 · PROFILE
+         ================================================================== -->
+    <section class="section wrap" aria-labelledby="profile-title">
+      <div class="kicker reveal"><span class="kicker__num">&sect; 03</span><span class="label">Profile</span></div>
+      <div class="split">
+        <figure class="portrait reveal">
+          <img src="assets/portrait-800.webp" width="800" height="1153" loading="lazy" decoding="async"
+            alt="Portrait of Leonardo Maver, smiling. The left half of his face is rendered as a triangulated wireframe, the right half is a black-and-white photograph.">
+          <figcaption class="caption"><b>Fig. 1</b>Portrait, half rendered. Analysis on one side, the rest of me on the other. The eyes are the same on both.</figcaption>
+        </figure>
+
+        <div class="split__text">
+          <h2 class="heading reveal" id="profile-title">A physicist who wandered into biology and stayed long enough to become <em>fluent</em>.</h2>
+          <div class="prose reveal">
+            <p>Fluency turned out to be the valuable part. For seven years I stood between materials engineers and cell biologists, between a machine and the person who needed an answer from it, between a result and what it meant for the next decision. I designed the experiments, built the rigs when nobody sold what we needed, wrote the analysis, and then explained all of it to the people deciding what came next.</p>
+            <p>Since June 2026 I do a version of the same thing at ZEISS, with microscopes and the scientists who use them. Around the edges I build software, mostly Python, mostly with language models inside, because the fastest way to understand a technology is to make it do something you care about.</p>
+            <p>The direction I'm walking in is where hard science meets hard choices: which technology is ready, which one is a beautiful paper and little else, and how to tell the difference before the money does.</p>
+          </div>
+          <a class="more reveal" href="about.html">Read the long version</a>
         </div>
+      </div>
+    </section>
 
-      </section>
+    <!-- ==================================================================
+         § 04 · SELECTED WORK
+         ================================================================== -->
+    <section class="section wrap" aria-labelledby="work-title">
+      <div class="kicker reveal"><span class="kicker__num">&sect; 04</span><span class="label">Built out of curiosity</span></div>
+      <h2 class="heading reveal" id="work-title">Four tools I built because I wanted them to exist.</h2>
 
-    </div><!-- /.home-wrapper__left -->
+      <ol class="work">
+        <li class="reveal">
+          <a class="work__link" href="projects.html#competitive-intelligence">
+            <span class="work__num">I</span>
+            <span>
+              <span class="work__title">Competitive Intelligence Tool</span>
+              <span class="work__desc">Maps a niche scientific field in minutes by reading the affiliations in its papers, checking every candidate against the open web, and writing the report.</span>
+              <span class="work__stack label">Python &middot; Streamlit &middot; BeautifulSoup &middot; Anthropic API &middot; Ollama</span>
+            </span>
+            <span class="work__fig"><img src="assets/figures/competitive-intelligence.svg" width="800" height="500" loading="lazy" alt=""></span>
+          </a>
+        </li>
+        <li class="reveal">
+          <a class="work__link" href="projects.html#fragrance-explorer">
+            <span class="work__num">II</span>
+            <span>
+              <span class="work__title">Fragrance Explorer</span>
+              <span class="work__desc">Twenty thousand perfumes treated as documents, my taste treated as a vector, and a language model to explain why a stranger might suit me.</span>
+              <span class="work__stack label">Python &middot; scikit-learn &middot; Streamlit &middot; Anthropic API</span>
+            </span>
+            <span class="work__fig"><img src="assets/figures/fragrance-explorer.svg" width="800" height="500" loading="lazy" alt=""></span>
+          </a>
+        </li>
+        <li class="reveal">
+          <a class="work__link" href="projects.html#gym-tracker">
+            <span class="work__num">III</span>
+            <span>
+              <span class="work__title">Gym Tracker</span>
+              <span class="work__desc">A training log that divides everything by bodyweight, because a number without a denominator is just an opinion.</span>
+              <span class="work__stack label">Python &middot; Streamlit &middot; Plotly &middot; Anthropic API</span>
+            </span>
+            <span class="work__fig"><img src="assets/figures/gym-tracker.svg" width="800" height="500" loading="lazy" alt=""></span>
+          </a>
+        </li>
+        <li class="reveal">
+          <a class="work__link" href="projects.html#knowledge-map">
+            <span class="work__num">IV</span>
+            <span>
+              <span class="work__title">Knowledge Map</span>
+              <span class="work__desc">A graph where the books I read argue with each other, and a language model keeps the minutes.</span>
+              <span class="work__stack label">Python &middot; Streamlit &middot; NetworkX &middot; Claude API</span>
+            </span>
+            <span class="work__fig"><img src="assets/figures/knowledge-map.svg" width="800" height="500" loading="lazy" alt=""></span>
+          </a>
+        </li>
+      </ol>
+      <a class="more reveal" href="projects.html">How each one works</a>
+    </section>
 
-    <!-- Portrait photo -->
-    <div class="home-wrapper__right">
-      <img
-        src="assets/hero-portrait.webp"
-        alt="Leonardo Maver"
-        class="home-portrait"
-      />
-    </div>
+    <!-- ==================================================================
+         § 05 · OFF THE CLOCK
+         ================================================================== -->
+    <section class="section wrap" aria-labelledby="offclock-title">
+      <div class="kicker reveal"><span class="kicker__num">&sect; 05</span><span class="label" id="offclock-title">Off the clock</span></div>
+      <div class="offclock">
+        <p class="offclock__text reveal">Perfumes studied like spectra and then, now and again, simply worn. Kickboxing and <em>ballo liscio</em>, which teach the same lesson in different shoes. Museums visited for the light. Trains instead of planes, whenever the timetable allows.</p>
+        <div class="reveal">
+          <p class="offclock__aside">Someone who reads Montale and plays small, atmospheric indie games has no business pretending to be one thing. The long version has footnotes.</p>
+          <a class="more" href="about.html">About</a>
+        </div>
+      </div>
+    </section>
 
-  </div><!-- /.home-wrapper -->
+    <!-- ==================================================================
+         § 06 · CONTACT
+         ================================================================== -->
+    <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
+      <div class="kicker reveal"><span class="kicker__num">&sect; 06</span><span class="label">Contact</span></div>
+      <h2 class="contact__title reveal" id="contact-title">If you have something worth looking at <em>closely</em>, I'd like to see it.</h2>
 
-  <!-- ============================================================
-       PROJECTS
-       ============================================================ -->
-  <section class="projects" aria-label="Selected projects">
+      <ul class="contact__links">
+        <li class="reveal">
+          <a class="contact__link" href="https://www.linkedin.com/in/leoturambar" target="_blank" rel="me noopener noreferrer">
+            <span class="label">LinkedIn</span><span class="contact__handle">in/leoturambar</span><span class="contact__arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        <li class="reveal">
+          <a class="contact__link" href="https://github.com/leoturambar" target="_blank" rel="me noopener noreferrer">
+            <span class="label">GitHub</span><span class="contact__handle">github.com/leoturambar</span><span class="contact__arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        <li class="reveal">
+          <a class="contact__link" href="https://scholar.google.com/citations?user=0VsWUF8AAAAJ&amp;hl=en" target="_blank" rel="me noopener noreferrer">
+            <span class="label">Google Scholar</span><span class="contact__handle">Papers and citations</span><span class="contact__arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+      </ul>
+    </section>
 
-    <div class="projects__header">
-      <h2>Selected Projects</h2>
-    </div>
-
-    <ol class="projects__list" role="list">
-
-      <!-- 01 · Competitive Intelligence Tool -->
-      <li>
-        <a href="projects.html#competitive-intelligence"
-           class="project-card"
-           aria-label="Competitive Intelligence Tool — detail page">
-          <span class="project-card__index">01</span>
-          <div class="project-card__body">
-            <h3 class="project-card__title">Competitive Intelligence Tool</h3>
-            <p class="project-card__pitch">
-              Automated pipeline for landscape analysis in biotech and deeptech —
-              scrapes sources, extracts structured data via LLM, and produces
-              formatted HTML reports.
-            </p>
-            <p class="project-card__stack">
-              Python · Streamlit · Anthropic API · BeautifulSoup · Ollama
-            </p>
-            <span class="project-card__link" aria-hidden="true">View project</span>
-          </div>
-        </a>
-      </li>
-
-      <!-- 02 · Fragrance Explorer -->
-      <li>
-        <a href="projects.html#fragrance-explorer"
-           class="project-card"
-           aria-label="Fragrance Explorer — detail page">
-          <span class="project-card__index">02</span>
-          <div class="project-card__body">
-            <h3 class="project-card__title">Fragrance Explorer</h3>
-            <p class="project-card__pitch">
-              AI-powered personal recommender across ~20k fragrances — TF-IDF
-              on olfactory note pyramids, rating-based profile building, and
-              LLM-generated explanations.
-            </p>
-            <p class="project-card__stack">
-              Python · Streamlit · scikit-learn · Anthropic API
-            </p>
-            <span class="project-card__link" aria-hidden="true">View project</span>
-          </div>
-        </a>
-      </li>
-
-      <!-- 03 · Gym Tracker -->
-      <li>
-        <a href="projects.html#gym-tracker"
-           class="project-card"
-           aria-label="Gym Tracker — detail page">
-          <span class="project-card__index">03</span>
-          <div class="project-card__body">
-            <h3 class="project-card__title">Gym Tracker</h3>
-            <p class="project-card__pitch">
-              Training log built around the Relative Training Volume metric,
-              with AI coaching analysis to flag recovery debt and progression
-              patterns.
-            </p>
-            <p class="project-card__stack">
-              Python · Streamlit · Plotly · Anthropic API
-            </p>
-            <span class="project-card__link" aria-hidden="true">View project</span>
-          </div>
-        </a>
-      </li>
-
-    </ol>
-
-    <div class="projects__footer">
-      <a href="projects.html" class="projects__view-all">View all projects</a>
-    </div>
-
-  </section>
-
-  <!-- ============================================================
-       CONTACT / FOOTER
-       ============================================================ -->
-  <section id="contact" class="contact" aria-label="Contact">
-
-    <div class="contact__row">
-
-      <h2 class="contact__title">Find me</h2>
-
-      <div class="contact__links">
-
-      <a href="https://github.com/leoturambar"
-         class="contact__link"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="GitHub profile">
-        <svg class="contact__icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58
-            0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76
-            -1.09-.75.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1
-            .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.39 1.24-3.23
-            -.13-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0
-            2.05.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.18.77.84 1.24
-            1.92 1.24 3.23 0 4.62-2.81 5.64-5.49 5.94.43.37.81 1.1.81 2.22 0 1.61-.01
-            2.9-.01 3.29 0 .32.22.7.83.58A12 12 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"/>
-        </svg>
-        <span>GitHub</span>
-      </a>
-
-      <a href="https://www.linkedin.com/in/leoturambar"
-         class="contact__link"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="LinkedIn profile">
-        <svg class="contact__icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14
-            2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27
-            5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12
-            20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.74v20.51C0 23.22.8 24
-            1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.74C24 .78 23.2 0 22.22 0z"/>
-        </svg>
-        <span>LinkedIn</span>
-      </a>
-
-      <a href="https://scholar.google.com/citations?user=0VsWUF8AAAAJ&amp;hl=en"
-         class="contact__link"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="Google Scholar profile">
-        <svg class="contact__icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/>
-        </svg>
-        <span>Google Scholar</span>
-      </a>
-
-      </div><!-- /.contact__links -->
-
-    </div>
-
-  </section>
+  </main>
 
   <footer class="site-footer">
-    <p class="site-footer__copy">
-      © 2026 <span>Leonardo Maver</span>
-    </p>
+    <div class="wrap">
+      <p><b>Leonardo Maver</b><br>Physicist. Application Specialist, Life Sciences Microscopy, ZEISS, Milan.</p>
+      <p>Set in Instrument Serif, Newsreader and IBM Plex Mono. Built without frameworks: HTML, CSS and a little JavaScript. The cells above are simulated; the ones in the paper were real.</p>
+      <p>&copy; 2026</p>
+    </div>
   </footer>
 
-  <!-- ============================================================
-       SCRIPTS
-       ============================================================ -->
-  <script>
-    /* ============================================================
-       NAV REVEAL
-       ============================================================ */
-    (function () {
-      const nav  = document.querySelector('.nav');
-      const hero = document.querySelector('.hero');
-
-      if (!nav || !hero) return;
-
-      function onScroll() {
-        const heroBottom = hero.getBoundingClientRect().bottom;
-        if (heroBottom < 80) {
-          nav.classList.add('is-visible');
-        } else {
-          nav.classList.remove('is-visible');
-          nav.classList.remove('has-bg');
-          return;
-        }
-        if (heroBottom < 0) {
-          nav.classList.add('has-bg');
-        } else {
-          nav.classList.remove('has-bg');
-        }
-      }
-
-      window.addEventListener('scroll', onScroll, { passive: true });
-    })();
-  </script>
-
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/cells.js" defer></script>
 </body>
 </html>

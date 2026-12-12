@@ -1,621 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="About Leonardo Maver — physicist and researcher, now an Application Specialist — Life Sciences Microscopy at Zeiss." />
-  <meta property="og:title" content="About — Leonardo Maver" />
-  <meta property="og:description" content="Seven years making cells do things they weren't supposed to. The science was real. Now in industry, at Zeiss, in life sciences microscopy." />
-  <meta property="og:image" content="https://leoturambar.github.io/assets/og-image.jpg" />
-  <meta property="og:url" content="https://leoturambar.github.io/about.html" />
-  <meta property="og:type" content="website" />
-  <title>About — Leonardo Maver</title>
-
-  <!-- Google Fonts: DM Serif Display (headings) + Inter (body) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-
-  <style>
-    /* ============================================================
-       CSS CUSTOM PROPERTIES
-       ============================================================ */
-    :root {
-      --color-bg:      #0d0d0d;
-      --color-text:    #f0ede8;
-      --color-accent:  #c8a96e;
-      --color-muted:   rgba(240, 237, 232, 0.45);
-      --color-border:  rgba(240, 237, 232, 0.12);
-
-      --font-display: 'DM Serif Display', Georgia, serif;
-      --font-body:    'Inter', system-ui, sans-serif;
-
-      --size-xs:   0.75rem;   /*  12px */
-      --size-sm:   0.875rem;  /*  14px */
-      --size-base: 1rem;      /*  16px */
-      --size-md:   1.125rem;  /*  18px */
-      --size-lg:   1.5rem;    /*  24px */
-      --size-xl:   2rem;      /*  32px */
-      --size-2xl:  3rem;      /*  48px */
-      --size-3xl:  4.5rem;    /*  72px */
-      --size-4xl:  7rem;      /* 112px */
-
-      --transition-fast:   150ms ease;
-      --transition-medium: 300ms ease;
-    }
-
-    /* ============================================================
-       RESET & BASE
-       ============================================================ */
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      font-size: 16px;
-      scroll-behavior: smooth;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      background-color: var(--color-bg);
-      color: var(--color-text);
-      font-family: var(--font-body);
-      font-weight: 300;
-      font-size: var(--size-base);
-      line-height: 1.6;
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img, svg {
-      display: block;
-      max-width: 100%;
-    }
-
-    ul, ol {
-      list-style: none;
-    }
-
-    /* ============================================================
-       TYPOGRAPHY HELPERS
-       ============================================================ */
-    .display {
-      font-family: var(--font-display);
-      font-weight: 400;
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-    }
-
-    .label {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--color-muted);
-    }
-
-    /* ============================================================
-       NAV  (identical to projects.html)
-       No hero — is-visible and has-bg set in HTML.
-       ============================================================ */
-    .nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      padding: 1.5rem 8vw;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(-6px);
-      transition:
-        opacity var(--transition-medium),
-        transform var(--transition-medium),
-        background-color var(--transition-medium),
-        backdrop-filter var(--transition-medium);
-    }
-
-    .nav.is-visible {
-      opacity: 1;
-      pointer-events: auto;
-      transform: translateY(0);
-    }
-
-    .nav.has-bg {
-      background-color: rgba(13, 13, 13, 0.82);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--color-border);
-    }
-
-    .nav__wordmark {
-      font-family: var(--font-display);
-      font-size: var(--size-sm);
-      letter-spacing: 0.04em;
-      color: var(--color-text);
-      opacity: 0.7;
-      transition: opacity var(--transition-fast);
-    }
-
-    .nav__wordmark:hover { opacity: 1; }
-
-    .nav__links {
-      display: flex;
-      align-items: center;
-      gap: 2.5rem;
-    }
-
-    .nav__link {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--color-muted);
-      transition: color var(--transition-fast);
-      position: relative;
-    }
-
-    .nav__link::after {
-      content: '';
-      position: absolute;
-      bottom: -3px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background-color: var(--color-accent);
-      transition: width var(--transition-medium);
-    }
-
-    .nav__link:hover              { color: var(--color-text); }
-    .nav__link:hover::after       { width: 100%; }
-
-    /* Active page — permanent underline, no JS needed */
-    .nav__link[aria-current="page"]        { color: var(--color-text); }
-    .nav__link[aria-current="page"]::after { width: 100%; }
-
-    /* ── Nav responsive ─────────────────────────────────────────── */
-    @media (max-width: 560px) {
-      .nav                  { padding: 1.25rem 6vw; }
-      .nav__links           { gap: 1.5rem; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; }
-      .nav__wordmark        { font-size: var(--size-xs); }
-    }
-
-    /* ============================================================
-       PAGE HEADER
-       ============================================================ */
-    .page-header {
-      padding: 7rem 8vw 3rem;
-    }
-
-    .page-header__inner {
-      padding-top: 1.75rem;
-      border-top: 1px solid var(--color-accent);
-      max-width: 780px;
-    }
-
-    /* Opening motif — large italic statement, functions as h1 */
-    .page-header__motif {
-      font-family: var(--font-display);
-      font-style: italic;
-      font-size: var(--size-2xl);
-      font-weight: 400;
-      line-height: 1.25;
-      letter-spacing: -0.02em;
-      color: var(--color-text);
-      margin-top: 1.25rem;
-    }
-
-    /* ── Page header responsive ─────────────────────────────────── */
-    @media (max-width: 900px) {
-      .page-header__motif { font-size: var(--size-xl); }
-    }
-
-    @media (max-width: 560px) {
-      .page-header        { padding: 6rem 6vw 2.5rem; }
-      .page-header__motif { font-size: var(--size-lg); }
-    }
-
-    /* ============================================================
-       ABOUT WRAPPER
-       Two-column layout mirroring the homepage: the header + body
-       scroll on the left (motif stays capped at 780px), the portrait
-       is sticky on the right. Collapses to one column below 900px.
-       ============================================================ */
-    .about-wrapper {
-      display: grid;
-      grid-template-columns: 3fr 2fr;
-      /* Subtle gradient spans both columns, matching index.html */
-      background:
-        radial-gradient(
-          ellipse 80% 60% at 75% 50%,
-          rgba(200, 169, 110, 0.055) 0%,
-          transparent 70%
-        ),
-        var(--color-bg);
-    }
-
-    .about-wrapper__right {
-      position: sticky;
-      top: 0;
-      height: 100vh;          /* full-viewport sticky panel */
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      padding-right: 8vw;
-      pointer-events: none;
-    }
-
-    .about-portrait {
-      width: 100%;
-      max-width: 1140px;
-      height: auto;
-      display: block;
-      object-fit: contain;
-      object-position: top;
-    }
-
-    /* Hide the portrait column on tablet and mobile */
-    @media (max-width: 900px) {
-      .about-wrapper        { display: block; }
-      .about-wrapper__right { display: none; }
-    }
-
-    /* ============================================================
-       ABOUT BODY
-       ============================================================ */
-    .about-body {
-      padding: 0 8vw;
-    }
-
-    /* ============================================================
-       ABOUT SECTIONS
-       Each section breathes with generous vertical padding.
-       No decorative borders — whitespace does the work.
-       ============================================================ */
-    .about-section {
-      max-width: 780px;
-      padding: 4.5rem 0;
-      border-top: 1px solid var(--color-border);
-    }
-
-    .about-section:first-child {
-      border-top: none;
-      padding-top: 3rem;
-    }
-
-    /* Body text */
-    .about-section p {
-      font-family: var(--font-body);
-      font-size: var(--size-md);
-      font-weight: 300;
-      line-height: 1.75;
-      color: var(--color-muted);
-    }
-
-    /* Paragraph spacing within a section */
-    .about-section p + p {
-      margin-top: 1.5rem;
-    }
-
-    /* Key phrases — full brightness, slightly heavier */
-    .about-section p strong {
-      color: var(--color-text);
-      font-weight: 400;
-    }
-
-    /* Personal-section divider — display italic line that marks the
-       shift from the professional arc to the personal. */
-    .about-section .about-divider {
-      font-family: var(--font-display);
-      font-style: italic;
-      font-size: var(--size-xl);
-      font-weight: 400;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      color: var(--color-text);
-      margin-bottom: 2.25rem;
-    }
-
-    /* Accent top-border sets the personal section apart from the
-       muted dividers above it. */
-    .about-section--personal {
-      border-top-color: var(--color-accent);
-    }
-
-    /* ── About sections responsive ──────────────────────────────── */
-    @media (max-width: 900px) {
-      .about-section            { padding: 3.5rem 0; }
-      .about-section p          { font-size: var(--size-base); }
-      .about-section .about-divider { font-size: var(--size-lg); }
-    }
-
-    @media (max-width: 560px) {
-      .about-body        { padding: 0 6vw; }
-      .about-section     { padding: 3rem 0; }
-    }
-
-    /* ============================================================
-       CLOSING PULL QUOTE
-       Treated as a standalone beat — generous top margin,
-       no label, no border decoration.
-       ============================================================ */
-    .closing-quote {
-      padding: 0 8vw 5rem;
-      margin-top: 5rem;
-    }
-
-    .closing-quote__text {
-      font-family: var(--font-display);
-      font-style: italic;
-      font-size: var(--size-3xl);
-      font-weight: 400;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      color: var(--color-text);
-      max-width: 780px;
-    }
-
-    /* ── Closing quote responsive ───────────────────────────────── */
-    @media (max-width: 900px) {
-      .closing-quote__text { font-size: var(--size-xl); }
-    }
-
-    @media (max-width: 560px) {
-      .closing-quote        { padding: 0 6vw 4rem; margin-top: 3.5rem; }
-      .closing-quote__text  { font-size: var(--size-lg); }
-    }
-
-    /* ============================================================
-       FOOTER  (identical to index.html)
-       ============================================================ */
-    .site-footer {
-      padding: 3rem 8vw;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-top: 4rem;
-      border-top: 1px solid var(--color-border);
-    }
-
-    .site-footer__copy {
-      font-family: var(--font-body);
-      font-size: var(--size-xs);
-      font-weight: 300;
-      letter-spacing: 0.06em;
-      color: var(--color-muted);
-    }
-
-    .site-footer__copy span {
-      color: var(--color-text);
-      font-weight: 400;
-    }
-
-    @media (max-width: 560px) {
-      .site-footer { padding: 2.5rem 6vw; margin-top: 2rem; }
-    }
-
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shedding light · About · Leonardo Maver</title>
+  <meta name="description" content="A short autobiography of a physicist who keeps ending up near microscopes: stem cells on solar panels, heart cells in California, and the other side of the microscope at ZEISS.">
+  <link rel="canonical" href="https://leoturambar.github.io/about.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://leoturambar.github.io/about.html">
+  <meta property="og:title" content="Shedding light · Leonardo Maver">
+  <meta property="og:description" content="A short autobiography of a physicist who keeps ending up near microscopes. With footnotes.">
+  <meta property="og:image" content="https://leoturambar.github.io/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b0a09">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ============================================================
-       NAV
-       No hero — is-visible and has-bg set in HTML.
-       ============================================================ -->
-  <nav class="nav is-visible has-bg" aria-label="Main navigation">
-    <a href="index.html" class="nav__wordmark">Leonardo Maver</a>
-    <ul class="nav__links" role="list">
-      <li><a href="about.html"       class="nav__link" aria-current="page">About</a></li>
-      <li><a href="experience.html"  class="nav__link">Experience</a></li>
-      <li><a href="projects.html"    class="nav__link">Projects</a></li>
-      <li><a href="skills.html"      class="nav__link">Skills</a></li>
-      <li><a href="index.html#contact" class="nav__link">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- ============================================================
-       ABOUT WRAPPER
-       Left column scrolls (header + body); right column holds the
-       sticky portrait, mirroring the homepage layout.
-       ============================================================ -->
-  <div class="about-wrapper">
-    <div class="about-wrapper__left">
-
-  <!-- ============================================================
-       PAGE HEADER
-       ============================================================ -->
-  <header class="page-header">
-    <div class="page-header__inner">
-      <p class="label">About</p>
-      <h1 class="page-header__motif">
-        Seven years making cells do things they weren't supposed to.
-        Now I've taken it into industry, where the problems move faster and the work pays for a life.
-      </h1>
-    </div>
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Leonardo Maver, home">Leonardo <em>Maver</em></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+      <span data-menu-label>Menu</span><span class="menu-toggle__bars" aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="about.html" aria-current="page"><span class="nav-num" aria-hidden="true">01</span>About</a></li>
+        <li><a href="experience.html"><span class="nav-num" aria-hidden="true">02</span>Experience</a></li>
+        <li><a href="projects.html"><span class="nav-num" aria-hidden="true">03</span>Projects</a></li>
+        <li><a href="skills.html"><span class="nav-num" aria-hidden="true">04</span>Skills</a></li>
+        <li><a href="index.html#contact"><span class="nav-num" aria-hidden="true">05</span>Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <!-- ============================================================
-       ABOUT BODY
-       ============================================================ -->
-  <div class="about-body">
+  <main id="main">
 
-    <!-- ── The lab ──────────────────────────────────────────────── -->
-    <section class="about-section" aria-label="The lab">
-      <p>
-        My PhD, obtained in the labs of Politecnico di Milano and Istituto Italiano di Tecnologia, 
-        was in physics, but <strong>the lab was cross-disciplinary
-        from day one</strong> — physicists working with biologists, engineers
-        working with clinicians, everyone translating for everyone else.
-        I became good at that translation. And at something harder to name:
-        the kind of problem-solving that looks like luck from the outside.
-        Machines that wouldn't work for anyone else would work for me.
-        None of it was magic. <strong>Patience, and a refusal to accept
-        that something broken couldn't be understood</strong>.
-      </p>
-      <p>
-        The work I'm most proud of isn't in any paper. It's a microscopy
-        analysis macro with instance segmentation that
-        <strong>reduced processing time by 80%</strong>. A custom double
-        patch-clamp setup assembled from parts and stubbornness. Arduino code
-        that ran overnight experiments so I didn't have to. Things that
-        <strong>made the lab function better and made other people's work
-        easier</strong>. I cared about that, probably more than I needed to.
-      </p>
-    </section>
+    <header class="page-head wrap essay-head">
+      <div>
+        <span class="label reveal"><span class="gold">01</span>&ensp;About</span>
+        <h1 class="page-head__title reveal">Shedding <em>light</em></h1>
+        <p class="page-head__standfirst reveal">A short autobiography of a physicist who keeps ending up near microscopes. With footnotes, because I couldn&rsquo;t help myself.</p>
+      </div>
+      <figure class="portrait reveal">
+        <img src="assets/portrait-800.webp" width="800" height="1153" decoding="async"
+          alt="Portrait of Leonardo Maver, smiling. The left half of his face is rendered as a triangulated wireframe, the right half is a black-and-white photograph.">
+        <figcaption class="caption"><b>Fig. 1</b>Portrait, half rendered. The eyes are the same on both sides.</figcaption>
+      </figure>
+    </header>
 
-    <!-- ── The drift ────────────────────────────────────────────── -->
-    <section class="about-section" aria-label="The drift">
-      <p>
-        I was still uncertain when I moved to the University of California. 
-        The uncertainty didn't last long. The hours saw to that, and so did a slower
-        realization: <strong>the system works exactly as it's meant to.
-        It just wasn't built for what I wanted from it</strong>.
-      </p>
-      <p>
-        What the US gave me, unexpectedly, was scale. A different kind of
-        distance from everything familiar forces a certain clarity. I understood
-        what I was good at, what I wanted, and what I was no longer willing to
-        trade away. <strong>At 34, still not being able to afford a used car
-        is just information.</strong>
-      </p>
-    </section>
+    <div class="essay-layout wrap">
+      <article class="essay">
 
-    <!-- ── The builder ──────────────────────────────────────────── -->
-    <section class="about-section" aria-label="The builder">
-      <p>
-        The months between have been busy. Mornings: job applications and
-        case studies. Afternoons: building. Python apps shipped solo, all
-        integrating LLMs into real workflows. Not a portfolio flex.
-        <strong>The problems are genuinely interesting</strong>, and the
-        fastest way to understand a technology is to use it for something
-        you actually care about.
-      </p>
-      <p>
-        The competitive intelligence tool maps a technical field in five
-        minutes. The fragrance recommender applies NLP to olfactory note
-        pyramids. The gym tracker normalizes training load by bodyweight so
-        the numbers mean something over time. The knowledge map turns what
-        I read into a graph I can explore.
-        <strong>Each one started from curiosity. They're all on GitHub.</strong>
-      </p>
-    </section>
+        <blockquote class="epigraph reveal"><p>My life is too large to be shrinking again.</p></blockquote>
 
-    <!-- ── Into industry ────────────────────────────────────────── -->
-    <section class="about-section" aria-label="Into industry">
-      <p>
-        <strong>The transition has a name now:</strong> Application Specialist
-        — Life Sciences Microscopy, at Zeiss. The commercial side of the
-        instruments I spent years pushing past their limits. The job keeps me
-        in labs, talking with scientists and clinicians, learning something
-        new every time. It's also where I sharpen what I'm actually after:
-        how to size up a technology fast, and how to solve problems that
-        don't come with a manual. <strong>New territory, and I'm the one
-        walking in.</strong>
-      </p>
-    </section>
+        <!-- I ============================================================ -->
+        <h2 class="essay__mark"><span class="essay__num" aria-hidden="true">I</span>Solar panels</h2>
 
-    <!-- ── The rest of it ───────────────────────────────────────── -->
-    <section class="about-section about-section--personal" aria-label="The rest of it">
+        <p class="dropcap">For about four years, whenever someone at dinner asked what I did, I said that I put stem cells on solar panels.</p>
 
-      <p class="about-divider">Enough about the work.</p>
+        <p>It was the kind of answer that ends a conversation politely or starts a much longer one, and it had the advantage of being almost true. The panels were a film of semiconducting polymer, a close cousin of the ones inside flexible solar cells.<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-1" aria-label="Note 1">1</button><span class="sn__note" id="sn-1" data-n="1" role="note">Poly(3-hexylthiophene), P3HT to its friends. Pronounce it with enough confidence and people assume you were there when it was discovered.</span></span> The stem cells came from human fat, one of the few research materials the world is in no danger of running out of. When light reached the polymer, the cells noticed: their membranes shifted voltage, and calcium moved through them like a rumour through a village. No electrodes, no drugs. Light, and a material clever enough to translate it.</p>
 
-      <p>
-        Before I was thirty I'd visited most of the major art museums in Europe.
-        I wrote my PhD thesis in LaTeX with a custom typography package because
-        the default looked bad and that bothered me. Fragrance note pyramids get
-        the same attention I once brought to experimental design. I care about
-        fabrics, cities, the way a room is lit.
-      </p>
-      <p>
-        The same filter runs through everything else. Fiction, essays, poetry,
-        manga, but only when the writing is good. Films for the craft or the
-        ideas, rarely the spectacle. Video games that are atmospheric and
-        story-rich, small precise indie things rather than MMOs. Metal for its
-        technical density, singer-songwriters for the weight of the words.
-        Trains over planes whenever I can: the scenery, the slowness, the
-        feeling of actually crossing a distance.
-      </p>
-      <p>
-        Then there's the body. Football and volleyball for the team, the
-        competition, the plain fun of it. Kickboxing and, lately, ballo liscio
-        for the opposite lesson: both put me in the center and ask me to lead,
-        to be decisive, to hold my ground, whether the thing across from me is
-        an opponent or a dance partner. All of it is mindfulness by another
-        name, the body fully present. The gym is the exception, less meditation
-        than measurement, though I keep at the dips and pull-ups partly because
-        calisthenics just looks cool.
-      </p>
-      <p>
-        <strong>It's the same sensibility behind the scientific work.</strong>
-        Precision. Attention. The conviction that how
-        something is made matters, not just whether it functions. I bring that
-        to everything I do, which is either a strength or an inconvenience
-        depending on the context.
-      </p>
-    </section>
+        <p>We published it in 2022.<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-2" aria-label="Note 2">2</button><span class="sn__note" id="sn-2" data-n="2" role="note">Abdel Aziz, Maver <em>et al.</em>, <a href="https://doi.org/10.1039/D2TC01426B" target="_blank" rel="noopener noreferrer">Journal of Materials Chemistry C</a>, 2022. I&rsquo;m the second name and a co-first author, a distinction academics care about enormously and everyone else not at all.</span></span> I still think of it as the moment I understood what I&rsquo;m for. I have rarely been the deepest expert in any single room. My natural habitat is the doorway between two of them. The physicists knew the material; the biologists knew the cells; someone had to know enough of both to ask the right question, and then stay in the lab until the answer came.</p>
 
-  </div><!-- /.about-body -->
+        <!-- II =========================================================== -->
+        <h2 class="essay__mark"><span class="essay__num" aria-hidden="true">II</span>Instruments</h2>
 
-    </div><!-- /.about-wrapper__left -->
+        <p class="no-indent">The published version of science is tidy. The lived version is mostly instruments, and instruments are mostly temperament. A patch-clamp rig is a microscope, a glass needle finer than a hair, and an amplifier sensitive enough to hear the electricity of a single cell over the hum of the building.<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-3" aria-label="Note 3">3</button><span class="sn__note" id="sn-3" data-n="3" role="note">Erwin Neher and Bert Sakmann won the Nobel Prize for this technique in 1991. I got a backache and a lasting respect for vibration-isolation tables.</span></span> When it works, you are listening to a living membrane. When it doesn&rsquo;t, which is most days, you learn patience in a very specific dialect.</p>
 
-    <!-- Portrait photo — sticky on the right -->
-    <div class="about-wrapper__right">
-      <img
-        src="assets/hero-portrait.webp"
-        alt="Leonardo Maver"
-        class="about-portrait"
-      />
+        <p>Slowly, without planning it, I became the person people came to when a machine refused to cooperate. I would like to call it talent. It was mostly stubbornness, and an inability to leave alone anything I didn&rsquo;t understand.</p>
+
+        <p>So the things I&rsquo;m proudest of from those years are mostly absent from the papers. A dual patch-clamp setup, assembled from parts and obstinacy and wired into a confocal microscope, so that we could press on a cell, listen to it and watch it light up, all at once. Arduino boards in 3D-printed cases that ran experiments through the night so that I didn&rsquo;t have to. An analysis pipeline built around a neural network that outlined cells faster and more consistently than any of us could, which turned two or three days of clicking into four hours of waiting. The group adopted it. I have rarely been happier than on the morning I realised I would never trace another cell by hand.</p>
+
+        <!-- III ========================================================== -->
+        <h2 class="essay__mark"><span class="essay__num" aria-hidden="true">III</span>California</h2>
+
+        <p class="no-indent">Then California, which I chose for the science, mostly.<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-4" aria-label="Note 4">4</button><span class="sn__note" id="sn-4" data-n="4" role="note">The remaining reasons were less scientific, and could be summarised by the word &ldquo;California&rdquo;.</span></span></p>
+
+        <p>At UC Irvine I grew heart cells from stem cells and spent a year and a half trying to help them grow up. Heart cells made this way stay stubbornly young, beating with the rhythm and the habits of a fetal heart, which matters if you want them to stand in for an adult one. I put them on light-driven substrates, built a way to record their electrical chatter across entire dishes, and kept the cultures alive for eighteen months without antibiotics and without a single contamination. That last number is the least glamorous on this page, and possibly the one I&rsquo;m proudest of.</p>
+
+        <p>Heart cells are stubborn, and science done properly is mostly an argument with stubborn things. You don&rsquo;t always win it. When you don&rsquo;t, you write down exactly how you lost, so that the next person can start further along.<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-5" aria-label="Note 5">5</button><span class="sn__note" id="sn-5" data-n="5" role="note">The line about finding ten thousand ways that won&rsquo;t work is usually credited to Edison and usually quoted as encouragement. Read with a lab notebook open, it&rsquo;s a methods section.</span></span></p>
+
+        <p>California gave me something else I hadn&rsquo;t packed for: distance. Nine time zones from everything familiar, you see your own life at a useful magnification. I understood what I was good at, what I wanted, and what I was no longer willing to trade away for it. Academia works exactly as designed. I had simply grown curious about the places it wasn&rsquo;t designed for, where a technology meets a budget, a deadline, and a person who has to decide.</p>
+
+        <!-- IV =========================================================== -->
+        <h2 class="essay__mark"><span class="essay__num" aria-hidden="true">IV</span>The months between</h2>
+
+        <p class="no-indent">Back in Italy, in the months between one life and the next, I built software the way I used to build experiments: because something annoying deserved a better answer. A tool that maps a scientific field by reading the affiliations printed in its papers. A recommender that treats twenty thousand perfumes as documents and my taste as a vector. A training log that divides everything by bodyweight. A graph in which the books I read can argue with each other.</p>
+
+        <p>Language models run inside all of them. They do the reading and the sorting; the judgement stays with me, and so does the responsibility for what comes out.<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-6" aria-label="Note 6">6</button><span class="sn__note" id="sn-6" data-n="6" role="note">One concession: the gym app closes every analysis with a quote from <em>Dodgeball</em>. That was a design decision, and I stand by it.</span></span> I learned more about how these systems behave in those months than a course could have taught me, mostly by watching them fail in interesting ways and working out why.</p>
+
+        <!-- V ============================================================ -->
+        <h2 class="essay__mark"><span class="essay__num" aria-hidden="true">V</span>The other side of the microscope</h2>
+
+        <p class="no-indent">Since June 2026 I&rsquo;ve been an application specialist for life-sciences microscopy at ZEISS, in Milan. I spend my days at the crossing I used to stand at from the other side: a scientist with a question, an instrument that could answer it, and between them a gap made of settings, software and doubt. My job is to close the gap. Some days that means optics. Some days it means building an image-analysis pipeline with a student, around their own data. Some days it means saying, in plain Italian, what the machine is actually doing.</p>
+
+        <p class="beat">Translation, again. I seem to have kept the job and changed the employer.</p>
+
+        <p class="no-indent">I&rsquo;m also learning the other half of the equation, the half a lab never shows you from the inside: how an institution chooses, what it needs as opposed to what it asks for, and how expertise becomes advice someone can act on. That half interests me more every month. It&rsquo;s where hard science meets hard choices, and it&rsquo;s where I intend to be useful for a long time.</p>
+
+        <!-- VI =========================================================== -->
+        <h2 class="essay__mark"><span class="essay__num" aria-hidden="true">VI</span>Enough about work</h2>
+
+        <p class="no-indent">Before I turned thirty I had walked through most of the great museums of Europe, largely for the light: Caravaggio&rsquo;s, which comes from nowhere and lands exactly where it&rsquo;s needed; Piero della Francesca&rsquo;s, which seems to have been measured before it was painted. I typeset my doctoral thesis with a custom LaTeX style because the default one looked wrong. Nobody would have noticed. I would have.<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-7" aria-label="Note 7">7</button><span class="sn__note" id="sn-7" data-n="7" role="note">Donald Knuth wrote TeX because he didn&rsquo;t like how his own books looked. I&rsquo;m in excellent company, and still slightly embarrassed.</span></span></p>
+
+        <p>I collect perfumes the way I once collected data: noting the pyramid, the top notes that leave within the hour, the base that stays on a scarf for days. Then, now and again, I give up on analysis entirely, because something smells like a <em>Mamma Mia</em> night on a Greek island and that is the whole review.</p>
+
+        <p>I read across the shelf without a hierarchy: Baricco and Tolkien, M&aacute;rquez and Pratchett, Dumas when I want to feel something at full volume, Montale on a quiet evening, manga on most of the others. I listen to metal for its engineering and to the <i lang="it">cantautori</i> for their words. I take the train whenever the timetable allows, because a distance you can watch go by is a distance you have actually travelled.</p>
+
+        <p>Then there&rsquo;s the body, which a physicist is liable to forget he owns. Football and volleyball, for the team and the plain fun of it. Kickboxing and, lately, <i lang="it">ballo liscio</i>,<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-8" aria-label="Note 8">8</button><span class="sn__note" id="sn-8" data-n="8" role="note">For the non-Italian reader: the ballroom dancing of Romagna&rsquo;s summer festivals, waltzes and mazurkas, danced mostly by people older than my parents, every one of whom is better at it than I am.</span></span> which turn out to teach the same lesson: someone is in front of you, and you have to lead. The gym is the exception, less meditation than measurement. I keep at the dips and pull-ups partly for my health and partly because calisthenics looks cool, and I&rsquo;ve stopped pretending that isn&rsquo;t a reason.</p>
+
+        <!-- VII ========================================================== -->
+        <h2 class="essay__mark"><span class="essay__num" aria-hidden="true">VII</span>Seeing</h2>
+
+        <p class="no-indent">If there is a common thread, it&rsquo;s attention: the conviction that how something is made matters, and that most things reward being looked at more closely than we usually have time for. It&rsquo;s a useful trait in a laboratory and an expensive one in a perfume shop.</p>
+
+        <p>In 1936, announcing a new magazine called <em>Life</em>, Henry Luce listed the reasons to look at the world. Among them: to see and be amazed; to see and be instructed.<span class="sn"><button class="sn__ref" type="button" aria-expanded="false" aria-controls="sn-9" aria-label="Note 9">9</button><span class="sn__note" id="sn-9" data-n="9" role="note">Henry R. Luce, prospectus for <em>Life</em>, 1936. Not a bad job description for a microscope, or for the person standing next to one.</span></span> I&rsquo;ve been working through that list, one instrument at a time.</p>
+
+        <p class="beat">These days, when someone at dinner asks what I do, I say that I help people see. It&rsquo;s almost true, and it starts much better conversations.</p>
+
+        <div class="essay-end">
+          <a class="more" href="experience.html">The record, in order</a>
+          <a class="more" href="index.html#contact">Get in touch</a>
+        </div>
+      </article>
     </div>
 
-  </div><!-- /.about-wrapper -->
+  </main>
 
-  <!-- ============================================================
-       CLOSING PULL QUOTE
-       ============================================================ -->
-  <div class="closing-quote">
-    <p class="closing-quote__text">
-      "My life is too large to be shrinking again."
-    </p>
-  </div>
-
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
   <footer class="site-footer">
-    <p class="site-footer__copy">
-      © 2026 <span>Leonardo Maver</span>
-    </p>
+    <div class="wrap">
+      <p><b>Leonardo Maver</b><br>Physicist. Application Specialist, Life Sciences Microscopy, ZEISS, Milan.</p>
+      <p>Set in Instrument Serif, Newsreader and IBM Plex Mono. Built without frameworks: HTML, CSS and a little JavaScript.</p>
+      <p>&copy; 2026</p>
+    </div>
   </footer>
 
-  <!-- ============================================================
-       SCRIPTS
-       No hero on this page — nav is shown immediately, matching
-       experience.html and skills.html.
-       ============================================================ -->
-  <script>
-    (function () {
-      const nav = document.querySelector('.nav');
-      if (!nav) return;
-      document.addEventListener('DOMContentLoaded', function () {
-        nav.classList.add('is-visible', 'has-bg');
-      });
-    })();
-  </script>
-
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

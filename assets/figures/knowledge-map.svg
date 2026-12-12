@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title id="t">Knowledge Map, schematic</title>
+<desc id="d">Three clusters of concepts around Judt, Fisher and Han, joined by gold junction nodes such as technofeudalism, where separate lines of reading meet.</desc>
+<rect width="800" height="500" fill="#13110f"/>
+<path d="M18 28 V18 H28" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M782 28 V18 H772" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M18 472 V482 H28" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M782 472 V482 H772" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<line x1="200.0" y1="240.0" x2="295.1" y2="226.8" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="200.0" y1="240.0" x2="256.3" y2="277.9" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="200.0" y1="240.0" x2="201.8" y2="311.8" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="200.0" y1="240.0" x2="176.3" y2="287.1" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="200.0" y1="240.0" x2="137.6" y2="256.2" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="200.0" y1="240.0" x2="128.1" y2="227.1" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="200.0" y1="240.0" x2="173.2" y2="161.9" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="200.0" y1="240.0" x2="214.7" y2="189.2" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="200.0" y1="240.0" x2="251.9" y2="204.2" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="128.1" y1="227.1" x2="295.1" y2="226.8" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="201.8" y1="311.8" x2="256.3" y2="277.9" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="256.3" y1="277.9" x2="295.1" y2="226.8" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="214.7" y1="189.2" x2="201.8" y2="311.8" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="251.9" y1="204.2" x2="128.1" y2="227.1" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="629.5" y2="147.2" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="639.9" y2="203.3" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="590.6" y2="224.3" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="498.0" y2="224.0" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="494.8" y2="155.6" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="484.4" y2="125.3" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="502.8" y2="94.3" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="594.1" y2="84.3" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="560.0" y1="150.0" x2="617.3" y2="110.0" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.6" y1="224.3" x2="594.1" y2="84.3" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="629.5" y1="147.2" x2="594.1" y2="84.3" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="639.9" y1="203.3" x2="498.0" y2="224.0" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="484.4" y1="125.3" x2="639.9" y2="203.3" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.6" y1="224.3" x2="617.3" y2="110.0" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="693.5" y2="375.4" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="663.3" y2="435.6" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="626.1" y2="453.6" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="557.2" y2="420.7" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="500.5" y2="395.9" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="530.5" y2="339.5" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="535.0" y2="323.1" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="617.8" y2="283.7" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="590.0" y1="370.0" x2="656.0" y2="327.4" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="617.8" y1="283.7" x2="693.5" y2="375.4" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="500.5" y1="395.9" x2="693.5" y2="375.4" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="500.5" y1="395.9" x2="656.0" y2="327.4" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="693.5" y1="375.4" x2="535.0" y2="323.1" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="557.2" y1="420.7" x2="626.1" y2="453.6" stroke="#ede6d9" stroke-opacity="0.2"/>
+<line x1="395.0" y1="205.0" x2="200.0" y2="240.0" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<line x1="395.0" y1="205.0" x2="560.0" y2="150.0" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<line x1="410.0" y1="330.0" x2="200.0" y2="240.0" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<line x1="410.0" y1="330.0" x2="590.0" y2="370.0" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<line x1="410.0" y1="330.0" x2="560.0" y2="150.0" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<line x1="325.0" y1="120.0" x2="200.0" y2="240.0" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<line x1="325.0" y1="120.0" x2="560.0" y2="150.0" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<line x1="395.0" y1="205.0" x2="590.0" y2="370.0" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<circle cx="200" cy="240" r="9" fill="#13110f" stroke="#ede6d9" stroke-width="1.5"/>
+<text x="200" y="222" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#ede6d9" text-anchor="middle">Judt</text>
+<circle cx="295.1" cy="226.8" r="3.8" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="256.3" cy="277.9" r="4.1" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="201.8" cy="311.8" r="3.5" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="176.3" cy="287.1" r="3.2" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="137.6" cy="256.2" r="4.1" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="128.1" cy="227.1" r="2.6" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="173.2" cy="161.9" r="4.3" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="214.7" cy="189.2" r="3.2" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="251.9" cy="204.2" r="4.4" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="560" cy="150" r="9" fill="#13110f" stroke="#ede6d9" stroke-width="1.5"/>
+<text x="560" y="132" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#ede6d9" text-anchor="middle">Fisher</text>
+<circle cx="629.5" cy="147.2" r="3.8" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="639.9" cy="203.3" r="2.6" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="590.6" cy="224.3" r="4.1" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="498.0" cy="224.0" r="4.3" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="494.8" cy="155.6" r="3.6" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="484.4" cy="125.3" r="3.2" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="502.8" cy="94.3" r="3.1" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="594.1" cy="84.3" r="3.1" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="617.3" cy="110.0" r="4.2" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="590" cy="370" r="9" fill="#13110f" stroke="#ede6d9" stroke-width="1.5"/>
+<text x="590" y="352" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#ede6d9" text-anchor="middle">Han</text>
+<circle cx="693.5" cy="375.4" r="3.2" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="663.3" cy="435.6" r="3.0" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="626.1" cy="453.6" r="2.8" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="557.2" cy="420.7" r="2.6" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="500.5" cy="395.9" r="3.0" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="530.5" cy="339.5" r="4.0" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="535.0" cy="323.1" r="3.5" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="617.8" cy="283.7" r="3.0" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="656.0" cy="327.4" r="3.3" fill="#ede6d9" fill-opacity="0.65"/>
+<circle cx="395" cy="205" r="6.5" fill="#c9a96a"/>
+<circle cx="395" cy="205" r="12.5" fill="none" stroke="#c9a96a" stroke-opacity="0.35"/>
+<text x="395" y="235" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#c9a96a" fill-opacity="0.85" letter-spacing="1.2" text-anchor="middle">TECHNOFEUDALISM</text>
+<circle cx="410" cy="330" r="6.5" fill="#c9a96a"/>
+<circle cx="410" cy="330" r="12.5" fill="none" stroke="#c9a96a" stroke-opacity="0.35"/>
+<circle cx="325" cy="120" r="6.5" fill="#c9a96a"/>
+<circle cx="325" cy="120" r="12.5" fill="none" stroke="#c9a96a" stroke-opacity="0.35"/>
+<text x="40" y="462" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.45" letter-spacing="1.2" text-anchor="start">THEMES AS CLUSTERS · JUNCTIONS WHERE THEY MEET</text>
+<text x="760" y="462" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.4" letter-spacing="1.2" text-anchor="end">SCHEMATIC</text>
+</svg>

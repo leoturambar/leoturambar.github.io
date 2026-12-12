@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title id="t">Competitive Intelligence Tool, pipeline schematic</title>
+<desc id="d">Search results become pages; the densest affiliation window is extracted; candidates are verified against topic keywords; two language-model passes classify and structure them; a report of scored entity cards comes out.</desc>
+<rect width="800" height="500" fill="#13110f"/>
+<path d="M18 28 V18 H28" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M782 28 V18 H772" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M18 472 V482 H28" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M782 472 V482 H772" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<text x="95" y="462" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="middle">01 SEARCH</text>
+<text x="235" y="462" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="middle">02 EXTRACT</text>
+<text x="365" y="462" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="middle">03 VERIFY</text>
+<text x="500" y="462" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="middle">04 CLASSIFY</text>
+<text x="640" y="462" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="middle">05 STRUCTURE + REPORT</text>
+<line x1="40" y1="440" x2="760" y2="440" stroke="#ede6d9" stroke-opacity="0.12"/>
+<rect x="56" y="106" width="110" height="150" fill="#13110f" stroke="#ede6d9" stroke-opacity="0.25"/>
+<rect x="48" y="98" width="110" height="150" fill="#13110f" stroke="#ede6d9" stroke-opacity="0.25"/>
+<rect x="40" y="90" width="110" height="150" fill="#13110f" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="52" y1="112" x2="116" y2="112" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="124" x2="132" y2="124" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="136" x2="132" y2="136" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="148" x2="116" y2="148" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="160" x2="132" y2="160" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="172" x2="132" y2="172" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="184" x2="116" y2="184" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="196" x2="132" y2="196" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="208" x2="132" y2="208" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<line x1="52" y1="220" x2="116" y2="220" stroke="#ede6d9" stroke-opacity="0.28" stroke-width="2"/>
+<rect x="46" y="128" width="98" height="40" fill="#c9a96a" fill-opacity="0.2" stroke="#c9a96a" stroke-opacity="0.8"/>
+<text x="46" y="268" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#c9a96a" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">400-WORD WINDOW,</text>
+<text x="46" y="281" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#c9a96a" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">DENSEST IN</text>
+<text x="46" y="294" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#c9a96a" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">“INSTITUTE” · “LAB”</text>
+<path d="M150 150 C 190 150, 190 92, 222 92" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 120, 222 120" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 148, 222 148" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 176, 222 176" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 204, 222 204" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 232, 222 232" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 260, 222 260" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 288, 222 288" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 316, 222 316" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 344, 222 344" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 372, 222 372" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<path d="M150 150 C 190 150, 190 400, 222 400" fill="none" stroke="#ede6d9" stroke-opacity="0.12"/>
+<circle cx="235" cy="92" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="92" x2="292" y2="92" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<line x1="318" y1="92" x2="355" y2="92" stroke="#ede6d9" stroke-opacity="0.35"/>
+<circle cx="365" cy="92" r="6" fill="#ede6d9" fill-opacity="0.85"/>
+<circle cx="235" cy="120" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="120" x2="294" y2="120" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<path d="M359 114 l12 12 M371 114 l-12 12" stroke="#ede6d9" stroke-opacity="0.3"/>
+<circle cx="235" cy="148" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="148" x2="288" y2="148" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<line x1="318" y1="148" x2="355" y2="148" stroke="#ede6d9" stroke-opacity="0.35"/>
+<circle cx="365" cy="148" r="6" fill="#ede6d9" fill-opacity="0.85"/>
+<circle cx="235" cy="176" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="176" x2="308" y2="176" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<line x1="318" y1="176" x2="355" y2="176" stroke="#ede6d9" stroke-opacity="0.35"/>
+<circle cx="365" cy="176" r="6" fill="#ede6d9" fill-opacity="0.85"/>
+<circle cx="235" cy="204" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="204" x2="297" y2="204" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<path d="M359 198 l12 12 M371 198 l-12 12" stroke="#ede6d9" stroke-opacity="0.3"/>
+<circle cx="235" cy="232" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="232" x2="300" y2="232" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<line x1="318" y1="232" x2="355" y2="232" stroke="#ede6d9" stroke-opacity="0.35"/>
+<circle cx="365" cy="232" r="6" fill="#ede6d9" fill-opacity="0.85"/>
+<circle cx="235" cy="260" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="260" x2="289" y2="260" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<path d="M359 254 l12 12 M371 254 l-12 12" stroke="#ede6d9" stroke-opacity="0.3"/>
+<circle cx="235" cy="288" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="288" x2="287" y2="288" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<line x1="318" y1="288" x2="355" y2="288" stroke="#ede6d9" stroke-opacity="0.35"/>
+<circle cx="365" cy="288" r="6" fill="#ede6d9" fill-opacity="0.85"/>
+<circle cx="235" cy="316" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="316" x2="287" y2="316" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<line x1="318" y1="316" x2="355" y2="316" stroke="#ede6d9" stroke-opacity="0.35"/>
+<circle cx="365" cy="316" r="6" fill="#ede6d9" fill-opacity="0.85"/>
+<circle cx="235" cy="344" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="344" x2="285" y2="344" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<path d="M359 338 l12 12 M371 338 l-12 12" stroke="#ede6d9" stroke-opacity="0.3"/>
+<circle cx="235" cy="372" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="372" x2="297" y2="372" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<line x1="318" y1="372" x2="355" y2="372" stroke="#ede6d9" stroke-opacity="0.35"/>
+<circle cx="365" cy="372" r="6" fill="#ede6d9" fill-opacity="0.85"/>
+<circle cx="235" cy="400" r="6" fill="none" stroke="#ede6d9" stroke-opacity="0.6"/>
+<line x1="247" y1="400" x2="302" y2="400" stroke="#ede6d9" stroke-opacity="0.22" stroke-width="2"/>
+<path d="M359 394 l12 12 M371 394 l-12 12" stroke="#ede6d9" stroke-opacity="0.3"/>
+<text x="388" y="98" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="start">≥ 2 TOPIC</text>
+<text x="388" y="111" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="start">KEYWORDS ON</text>
+<text x="388" y="124" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="start">ITS OWN PAGES</text>
+<path d="M371 92 C 420 92, 430 200, 458 200" fill="none" stroke="#ede6d9" stroke-opacity="0.16"/>
+<path d="M371 148 C 420 148, 430 200, 458 200" fill="none" stroke="#ede6d9" stroke-opacity="0.16"/>
+<path d="M371 176 C 420 176, 430 200, 458 200" fill="none" stroke="#ede6d9" stroke-opacity="0.16"/>
+<path d="M371 232 C 420 232, 430 200, 458 200" fill="none" stroke="#ede6d9" stroke-opacity="0.16"/>
+<path d="M371 288 C 420 288, 430 200, 458 200" fill="none" stroke="#ede6d9" stroke-opacity="0.16"/>
+<path d="M371 316 C 420 316, 430 200, 458 200" fill="none" stroke="#ede6d9" stroke-opacity="0.16"/>
+<path d="M371 372 C 420 372, 430 200, 458 200" fill="none" stroke="#ede6d9" stroke-opacity="0.16"/>
+<rect x="458" y="176" width="86" height="48" rx="3" fill="none" stroke="#c9a96a" stroke-opacity="0.9"/>
+<text x="501" y="196" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#c9a96a" fill-opacity="0.9" letter-spacing="1.2" text-anchor="middle">LLM</text>
+<text x="501" y="211" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.6" letter-spacing="1.2" text-anchor="middle">YES / NO</text>
+<rect x="458" y="276" width="86" height="48" rx="3" fill="none" stroke="#c9a96a" stroke-opacity="0.9"/>
+<text x="501" y="296" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#c9a96a" fill-opacity="0.9" letter-spacing="1.2" text-anchor="middle">LLM</text>
+<text x="501" y="311" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.6" letter-spacing="1.2" text-anchor="middle">STRUCTURE</text>
+<line x1="501" y1="224" x2="501" y2="276" stroke="#c9a96a" stroke-opacity="0.6" stroke-dasharray="3 3"/>
+<text x="501" y="352" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="middle">NEVER SEES THE</text>
+<text x="501" y="365" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.5" letter-spacing="1.2" text-anchor="middle">UNVERIFIED POOL</text>
+<path d="M544 300 C 575 300, 570 150, 598 150" fill="none" stroke="#ede6d9" stroke-opacity="0.2"/>
+<rect x="598" y="92" width="162" height="64" fill="#13110f" stroke="#ede6d9" stroke-opacity="0.45"/>
+<line x1="610" y1="108" x2="690" y2="108" stroke="#ede6d9" stroke-opacity="0.75" stroke-width="3"/>
+<rect x="610" y="119" width="36" height="10" rx="5" fill="none" stroke="#c9a96a" stroke-opacity="0.8"/>
+<rect x="652" y="119" width="44" height="10" rx="5" fill="none" stroke="#ede6d9" stroke-opacity="0.4"/>
+<circle cx="614" cy="142" r="3.4" fill="#c9a96a"/>
+<circle cx="625" cy="142" r="3.4" fill="#c9a96a"/>
+<circle cx="636" cy="142" r="3.4" fill="#c9a96a"/>
+<circle cx="647" cy="142" r="3.4" fill="#c9a96a"/>
+<circle cx="658" cy="142" r="3.4" fill="#c9a96a"/>
+<line x1="680" y1="142" x2="748" y2="142" stroke="#ede6d9" stroke-opacity="0.2" stroke-width="2"/>
+<rect x="598" y="170" width="162" height="64" fill="#13110f" stroke="#ede6d9" stroke-opacity="0.45"/>
+<line x1="610" y1="186" x2="682" y2="186" stroke="#ede6d9" stroke-opacity="0.75" stroke-width="3"/>
+<rect x="610" y="197" width="36" height="10" rx="5" fill="none" stroke="#c9a96a" stroke-opacity="0.8"/>
+<rect x="652" y="197" width="44" height="10" rx="5" fill="none" stroke="#ede6d9" stroke-opacity="0.4"/>
+<circle cx="614" cy="220" r="3.4" fill="#c9a96a"/>
+<circle cx="625" cy="220" r="3.4" fill="#c9a96a"/>
+<circle cx="636" cy="220" r="3.4" fill="#c9a96a"/>
+<circle cx="647" cy="220" r="3.4" fill="#c9a96a"/>
+<circle cx="658" cy="220" r="3.4" fill="none" stroke="#ede6d9" stroke-opacity="0.4"/>
+<line x1="680" y1="220" x2="742" y2="220" stroke="#ede6d9" stroke-opacity="0.2" stroke-width="2"/>
+<rect x="598" y="248" width="162" height="64" fill="#13110f" stroke="#ede6d9" stroke-opacity="0.45"/>
+<line x1="610" y1="264" x2="674" y2="264" stroke="#ede6d9" stroke-opacity="0.75" stroke-width="3"/>
+<rect x="610" y="275" width="36" height="10" rx="5" fill="none" stroke="#c9a96a" stroke-opacity="0.8"/>
+<rect x="652" y="275" width="44" height="10" rx="5" fill="none" stroke="#ede6d9" stroke-opacity="0.4"/>
+<circle cx="614" cy="298" r="3.4" fill="#c9a96a"/>
+<circle cx="625" cy="298" r="3.4" fill="#c9a96a"/>
+<circle cx="636" cy="298" r="3.4" fill="#c9a96a"/>
+<circle cx="647" cy="298" r="3.4" fill="#c9a96a"/>
+<circle cx="658" cy="298" r="3.4" fill="none" stroke="#ede6d9" stroke-opacity="0.4"/>
+<line x1="680" y1="298" x2="736" y2="298" stroke="#ede6d9" stroke-opacity="0.2" stroke-width="2"/>
+<rect x="598" y="326" width="162" height="64" fill="#13110f" stroke="#ede6d9" stroke-opacity="0.45"/>
+<line x1="610" y1="342" x2="666" y2="342" stroke="#ede6d9" stroke-opacity="0.75" stroke-width="3"/>
+<rect x="610" y="353" width="36" height="10" rx="5" fill="none" stroke="#c9a96a" stroke-opacity="0.8"/>
+<rect x="652" y="353" width="44" height="10" rx="5" fill="none" stroke="#ede6d9" stroke-opacity="0.4"/>
+<circle cx="614" cy="376" r="3.4" fill="#c9a96a"/>
+<circle cx="625" cy="376" r="3.4" fill="#c9a96a"/>
+<circle cx="636" cy="376" r="3.4" fill="#c9a96a"/>
+<circle cx="647" cy="376" r="3.4" fill="none" stroke="#ede6d9" stroke-opacity="0.4"/>
+<circle cx="658" cy="376" r="3.4" fill="none" stroke="#ede6d9" stroke-opacity="0.4"/>
+<line x1="680" y1="376" x2="730" y2="376" stroke="#ede6d9" stroke-opacity="0.2" stroke-width="2"/>
+</svg>

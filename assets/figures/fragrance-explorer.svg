@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title id="t">Fragrance Explorer, schematic</title>
+<desc id="d">A note pyramid with top, heart and base tiers weighted 0.3, 0.6 and 1.0; beside it a scatter of fragrances by freshness and depth, with a personal profile and its nearest neighbours circled.</desc>
+<rect width="800" height="500" fill="#13110f"/>
+<path d="M18 28 V18 H28" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M782 28 V18 H772" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M18 472 V482 H28" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M782 472 V482 H772" fill="none" stroke="#ede6d9" stroke-opacity="0.3" stroke-width="1"/>
+<path d="M180.0 80 L180.0 80 L220.6 180 L139.4 180 Z" fill="#c9a96a" fill-opacity="0.07" stroke="#ede6d9" stroke-opacity="0.35"/>
+<text x="180" y="138.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#ede6d9" fill-opacity="0.7" letter-spacing="0.4" text-anchor="middle">bergamot</text>
+<text x="238.625" y="132.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">TOP</text>
+<text x="238.625" y="147.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#c9a96a" fill-opacity="0.95" letter-spacing="1.2" text-anchor="start">× 0.3</text>
+<path d="M139.4 180 L220.6 180 L265.3 290 L94.7 290 Z" fill="#c9a96a" fill-opacity="0.14" stroke="#ede6d9" stroke-opacity="0.35"/>
+<text x="180" y="243.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#ede6d9" fill-opacity="0.7" letter-spacing="0.4" text-anchor="middle">iris</text>
+<text x="283.3125" y="237.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">HEART</text>
+<text x="283.3125" y="252.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#c9a96a" fill-opacity="0.95" letter-spacing="1.2" text-anchor="start">× 0.6</text>
+<path d="M94.7 290 L265.3 290 L310.0 400 L50.0 400 Z" fill="#c9a96a" fill-opacity="0.24" stroke="#ede6d9" stroke-opacity="0.35"/>
+<text x="180" y="353.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#ede6d9" fill-opacity="0.7" letter-spacing="0.4" text-anchor="middle">vetiver</text>
+<text x="328.0" y="347.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">BASE</text>
+<text x="328.0" y="362.0" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#c9a96a" fill-opacity="0.95" letter-spacing="1.2" text-anchor="start">× 1.0</text>
+<text x="50" y="440" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.45" letter-spacing="1.2" text-anchor="start">THE PYRAMID, WEIGHTED BY WHAT LASTS</text>
+<line x1="420" y1="410" x2="760" y2="410" stroke="#ede6d9" stroke-opacity="0.4"/>
+<line x1="420" y1="410" x2="420" y2="90" stroke="#ede6d9" stroke-opacity="0.4"/>
+<text x="760" y="432" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.55" letter-spacing="1.2" text-anchor="end">FRESHNESS →</text>
+<text x="410" y="94" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.55" letter-spacing="1.2" text-anchor="end">DEPTH</text>
+<text x="410" y="108" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#ede6d9" fill-opacity="0.55" letter-spacing="1.2" text-anchor="end">↑</text>
+<circle cx="455.1" cy="163.9" r="7.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="457.5" cy="169.0" r="5.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="524.5" cy="133.9" r="5.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="509.8" cy="197.4" r="3.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="567.6" cy="138.7" r="6.2" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="616.8" cy="148.9" r="7.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="473.0" cy="227.0" r="2.9" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="554.8" cy="174.8" r="2.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="516.1" cy="150.8" r="2.2" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="462.2" cy="169.5" r="7.1" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="447.1" cy="186.7" r="5.0" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="481.4" cy="218.8" r="3.7" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="639.7" cy="181.6" r="7.0" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="495.7" cy="214.5" r="3.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="501.2" cy="164.2" r="6.6" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="441.0" cy="132.4" r="4.3" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="581.4" cy="200.6" r="2.0" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="527.4" cy="99.6" r="4.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="545.8" cy="184.8" r="2.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="456.3" cy="232.1" r="3.6" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="536.3" cy="160.1" r="7.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="506.0" cy="200.4" r="3.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="516.5" cy="170.9" r="6.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="527.9" cy="131.8" r="4.7" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="529.1" cy="116.7" r="2.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="492.4" cy="195.9" r="4.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="666.7" cy="284.4" r="7.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="671.3" cy="344.9" r="7.3" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="669.6" cy="276.7" r="7.1" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="644.2" cy="327.7" r="7.9" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="666.4" cy="285.1" r="6.6" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="639.0" cy="285.7" r="2.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="711.1" cy="286.8" r="3.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="621.1" cy="336.0" r="4.7" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="710.9" cy="325.2" r="5.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="678.2" cy="332.1" r="2.9" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="731.7" cy="352.6" r="3.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="686.8" cy="255.5" r="7.6" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="696.4" cy="225.2" r="7.3" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="618.4" cy="338.3" r="2.6" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="749.8" cy="290.3" r="3.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="647.7" cy="342.4" r="6.9" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="625.4" cy="332.2" r="3.1" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="654.7" cy="328.2" r="3.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="571.3" cy="341.4" r="5.7" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="637.9" cy="229.8" r="3.2" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="695.5" cy="310.8" r="4.7" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="685.5" cy="305.1" r="4.2" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="635.3" cy="322.9" r="4.2" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="749.8" cy="382.2" r="5.9" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="557.5" cy="329.1" r="2.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="602.6" cy="247.3" r="7.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="537.1" cy="400.4" r="2.1" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="538.8" cy="305.4" r="6.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="480.6" cy="99.6" r="2.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="483.5" cy="279.9" r="7.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="581.4" cy="349.5" r="6.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="644.5" cy="280.3" r="6.1" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="701.8" cy="325.6" r="4.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="624.2" cy="373.6" r="5.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="542.8" cy="294.4" r="5.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="568.4" cy="266.5" r="5.8" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="729.8" cy="255.5" r="6.4" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="505.3" cy="182.7" r="5.5" fill="#ede6d9" fill-opacity="0.22"/>
+<circle cx="522.0" cy="198.79999999999998" r="62" fill="none" stroke="#c9a96a" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<circle cx="506.0" cy="200.4" r="5.5" fill="none" stroke="#c9a96a" stroke-opacity="0.95"/>
+<circle cx="505.3" cy="182.7" r="7.5" fill="none" stroke="#c9a96a" stroke-opacity="0.95"/>
+<circle cx="545.8" cy="184.8" r="4.4" fill="none" stroke="#c9a96a" stroke-opacity="0.95"/>
+<circle cx="516.5" cy="170.9" r="8.8" fill="none" stroke="#c9a96a" stroke-opacity="0.95"/>
+<circle cx="492.4" cy="195.9" r="6.5" fill="none" stroke="#c9a96a" stroke-opacity="0.95"/>
+<circle cx="495.7" cy="214.5" r="5.4" fill="none" stroke="#c9a96a" stroke-opacity="0.95"/>
+<path d="M515.0 198.79999999999998 H529.0 M522.0 191.79999999999998 V205.79999999999998" stroke="#c9a96a" stroke-width="1.5"/>
+<text x="592.0" y="146.79999999999998" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#c9a96a" fill-opacity="0.85" letter-spacing="1.2" text-anchor="start">MY PROFILE</text>
+<text x="592.0" y="159.79999999999998" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.55" letter-spacing="1.2" text-anchor="start">COSINE NEIGHBOURS</text>
+<text x="760" y="440" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#ede6d9" fill-opacity="0.4" letter-spacing="1.2" text-anchor="end">SCHEMATIC, NOT REAL DATA</text>
+</svg>
