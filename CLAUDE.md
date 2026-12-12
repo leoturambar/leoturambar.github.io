@@ -25,8 +25,10 @@ Editorial voice and content decisions live in `context.md` (gitignored, offline)
 - assets/js/site.js: header state, mobile menu, reveal, page index, sidenotes (all pages)
 - assets/js/cells.js: hero calcium-imaging simulation (index.html only)
 - assets/figures/*.svg: project schematics, 800×500
-- assets/portrait-800.webp: optimized portrait used by the pages
-- assets/hero-portrait.webp/.png: original portrait files, kept as sources
+- assets/portrait-800.webp: portrait for Profile (below 1024px) and the About header
+- assets/portrait-hero.webp: transparent portrait in the home hero, 1024px and up;
+  served through <picture> with a media query, so phones never download it.
+  Above 1024px the Profile section hides its own copy and sets heading and text side by side
 - assets/og-image.jpg: 1200×630 social preview
 - assets/favicon.svg
 - sitemap.xml, robots.txt: SEO

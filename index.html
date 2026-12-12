@@ -71,6 +71,14 @@
       <canvas class="hero__canvas" data-cells role="img"
         aria-label="Animated illustration: a field of stem cells on a light-sensitive polymer. A warm light moves across them, and the cells it touches glow green as they respond."></canvas>
 
+      <!-- Desktop only. Below 1024px the <source> does not match, the <img> falls back to a
+           1px placeholder, so phones never download the portrait; there it appears in Profile. -->
+      <picture class="hero__portrait">
+        <source media="(min-width: 1024px)" srcset="assets/portrait-hero.webp">
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1000" height="1442" decoding="async"
+          alt="Portrait of Leonardo Maver, smiling. The left half of his face is rendered as a triangulated wireframe, the right half is a black-and-white photograph.">
+      </picture>
+
       <div class="hero__content">
         <span class="hero__eyebrow label">Physicist &middot; Application Specialist at ZEISS &middot; Milan</span>
         <h1 class="hero__name" id="hero-name"><span>Leonardo</span> <span class="hero__name-2">Maver</span></h1>

@@ -453,7 +453,39 @@ a { color: inherit; }
     linear-gradient(to bottom, rgba(11,10,9,0.7) 0%, rgba(11,10,9,0) 18%, rgba(11,10,9,0) 72%, rgba(11,10,9,0.9) 100%);
 }
 
+.hero__portrait { display: none; }
+@media (min-width: 1024px) {
+  .hero__portrait {
+    display: block;
+    grid-row: 1;
+    grid-column: 1;
+    justify-self: end;
+    align-self: end;
+    pointer-events: none;
+  }
+  .hero__portrait img {
+    display: block;
+    width: auto;
+    height: min(calc(100svh - var(--header-h) - 17rem), 46rem);
+    -webkit-mask-image: linear-gradient(to bottom, #000 74%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 74%, transparent 100%);
+  }
+  /* The face is already in the hero: Profile drops its copy and sets
+     heading and text side by side instead. */
+  .split > .portrait { display: none; }
+  .split { row-gap: 0; }
+  .split__text > .more { justify-self: start; }
+  .split__text { display: contents; }
+  .split__text > .heading { grid-column: 1; }
+  .split__text > :not(.heading) { grid-column: 2; }
+}
+
+/* Content and portrait share the first grid row; the foot sits in the second. */
 .hero__content {
+  grid-row: 1;
+  grid-column: 1;
+  position: relative;
+  z-index: 1;
   align-self: end;
   max-width: 78rem;
   cursor: auto;
@@ -491,6 +523,7 @@ a { color: inherit; }
 }
 
 .hero__foot {
+  grid-row: 2;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto auto;
   align-items: end;
